@@ -1,45 +1,45 @@
 {
-  "generated": "2026-11-28T19:00:00+00:00",
+  "generated": "2026-11-28T20:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 59453.8,
+      "price": 59318.9,
       "funding": 4.25177539459e-05,
       "fng": 10,
       "horizons": {
         "15分钟": {
           "score": -9.0,
           "verdict": "强烈做空",
-          "price": 59453.8
+          "price": 59318.9
         },
         "1小时": {
-          "score": -3.0,
+          "score": -5.0,
           "verdict": "做空",
-          "price": 59453.8
+          "price": 59318.9
         },
         "4小时": {
           "score": -9.0,
           "verdict": "强烈做空",
-          "price": 59453.8
+          "price": 59318.9
         },
         "日线": {
           "score": -1.0,
           "verdict": "观望",
-          "price": 59453.8
+          "price": 59318.9
         },
         "超短线": {
-          "score": -5.1,
+          "score": -3.3,
           "verdict": "偏空",
-          "price": 59453.8
+          "price": 59318.9
         },
         "中线": {
-          "score": -0.2,
+          "score": -0.3,
           "verdict": "观望",
-          "price": 59453.8
+          "price": 59318.9
         },
         "长线": {
           "score": -3.3,
           "verdict": "观望",
-          "price": 59453.8
+          "price": 59318.9
         }
       }
     },
