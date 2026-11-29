@@ -27,28 +27,28 @@
       }
     },
     "ETH": {
-      "price": 1653.51,
+      "price": 1657.34,
       "funding": 4.89020845882e-05,
       "live": {
         "long": {
-          "action": "平仓",
-          "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1680.82,
-          "account_stop_25x": 1643.59,
-          "price": 1653.51
+          "action": "持有",
+          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
+          "trail_stop": 1641.86,
+          "account_stop_25x": 1647.4,
+          "price": 1657.34
         },
         "short": {
           "action": "平仓",
-          "reason": "现价已经升破吊灯止损；放量且这根 K 线对着持仓",
-          "trail_stop": 1646.29,
-          "account_stop_25x": 1663.43,
-          "price": 1653.51
+          "reason": "现价已经升破吊灯止损",
+          "trail_stop": 1646.24,
+          "account_stop_25x": 1667.28,
+          "price": 1657.34
         }
       },
       "score_hint": {
-        "score": 4.0,
+        "score": 3.0,
         "verdict": "做多",
-        "price": 1653.51
+        "price": 1657.34
       }
     }
   }
