@@ -1,29 +1,29 @@
 {
-  "generated": "2026-11-29T14:00:00+00:00",
+  "generated": "2026-11-29T15:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 59651.3,
+      "price": 59901.0,
       "funding": 8.1572755895e-06,
       "live": {
         "long": {
-          "action": "平仓",
-          "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 60203.22,
-          "account_stop_25x": 59293.39,
-          "price": 59651.3
+          "action": "持有",
+          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
+          "trail_stop": 59181.79,
+          "account_stop_25x": 59541.59,
+          "price": 59901.0
         },
         "short": {
           "action": "平仓",
-          "reason": "现价已经升破吊灯止损；放量且这根 K 线对着持仓",
-          "trail_stop": 59485.38,
-          "account_stop_25x": 60009.21,
-          "price": 59651.3
+          "reason": "现价已经升破吊灯止损",
+          "trail_stop": 59532.01,
+          "account_stop_25x": 60260.41,
+          "price": 59901.0
         }
       },
       "score_hint": {
-        "score": 4.0,
-        "verdict": "做多",
-        "price": 59651.3
+        "score": 2.0,
+        "verdict": "观望",
+        "price": 59901.0
       }
     },
     "ETH": {
