@@ -1,54 +1,54 @@
 {
-  "generated": "2026-11-29T22:00:00+00:00",
+  "generated": "2026-11-29T23:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 59479.4,
+      "price": 59375.0,
       "funding": 4.94881721055e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损；MACD 红柱在缩短",
-          "trail_stop": 59503.86,
-          "account_stop_25x": 59122.52,
-          "price": 59479.4
+          "trail_stop": 59525.69,
+          "account_stop_25x": 59018.75,
+          "price": 59375.0
         },
         "short": {
           "action": "持有",
           "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 59672.04,
-          "account_stop_25x": 59836.28,
-          "price": 59479.4
+          "trail_stop": 59650.21,
+          "account_stop_25x": 59731.25,
+          "price": 59375.0
         }
       },
       "score_hint": {
-        "score": -7.0,
+        "score": -6.0,
         "verdict": "强烈做空",
-        "price": 59479.4
+        "price": 59375.0
       }
     },
     "ETH": {
-      "price": 1642.0,
+      "price": 1638.6,
       "funding": 4.31667237689e-05,
       "live": {
         "long": {
-          "action": "平仓",
-          "reason": "MACD 红柱在缩短；KDJ 的 K 下穿 D",
-          "trail_stop": 1633.87,
-          "account_stop_25x": 1632.15,
-          "price": 1642.0
+          "action": "减仓",
+          "reason": "MACD 红柱在缩短",
+          "trail_stop": 1634.11,
+          "account_stop_25x": 1628.77,
+          "price": 1638.6
         },
         "short": {
           "action": "持有",
           "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 1647.43,
-          "account_stop_25x": 1651.85,
-          "price": 1642.0
+          "trail_stop": 1647.19,
+          "account_stop_25x": 1648.43,
+          "price": 1638.6
         }
       },
       "score_hint": {
         "score": -7.0,
         "verdict": "强烈做空",
-        "price": 1642.0
+        "price": 1638.6
       }
     }
   }
