@@ -1,54 +1,54 @@
 {
-  "generated": "2026-11-29T21:00:00+00:00",
+  "generated": "2026-11-29T22:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 60211.3,
+      "price": 59479.4,
       "funding": 4.94881721055e-05,
       "live": {
         "long": {
           "action": "平仓",
-          "reason": "MACD 红柱在缩短；KDJ 的 K 下穿 D",
-          "trail_stop": 59623.14,
-          "account_stop_25x": 59850.03,
-          "price": 60211.3
+          "reason": "现价已经跌破吊灯止损；MACD 红柱在缩短",
+          "trail_stop": 59503.86,
+          "account_stop_25x": 59122.52,
+          "price": 59479.4
         },
         "short": {
-          "action": "平仓",
-          "reason": "现价已经升破吊灯止损",
-          "trail_stop": 59552.76,
-          "account_stop_25x": 60572.57,
-          "price": 60211.3
+          "action": "持有",
+          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
+          "trail_stop": 59672.04,
+          "account_stop_25x": 59836.28,
+          "price": 59479.4
         }
       },
       "score_hint": {
-        "score": 1.0,
-        "verdict": "观望",
-        "price": 60211.3
+        "score": -7.0,
+        "verdict": "强烈做空",
+        "price": 59479.4
       }
     },
     "ETH": {
-      "price": 1664.96,
+      "price": 1642.0,
       "funding": 4.31667237689e-05,
       "live": {
         "long": {
-          "action": "减仓",
-          "reason": "MACD 红柱在缩短",
-          "trail_stop": 1637.43,
-          "account_stop_25x": 1654.97,
-          "price": 1664.96
+          "action": "平仓",
+          "reason": "MACD 红柱在缩短；KDJ 的 K 下穿 D",
+          "trail_stop": 1633.87,
+          "account_stop_25x": 1632.15,
+          "price": 1642.0
         },
         "short": {
-          "action": "平仓",
-          "reason": "现价已经升破吊灯止损",
-          "trail_stop": 1643.87,
-          "account_stop_25x": 1674.95,
-          "price": 1664.96
+          "action": "持有",
+          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
+          "trail_stop": 1647.43,
+          "account_stop_25x": 1651.85,
+          "price": 1642.0
         }
       },
       "score_hint": {
-        "score": 1.0,
-        "verdict": "观望",
-        "price": 1664.96
+        "score": -7.0,
+        "verdict": "强烈做空",
+        "price": 1642.0
       }
     }
   }
