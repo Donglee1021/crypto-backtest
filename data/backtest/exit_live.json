@@ -1,54 +1,54 @@
 {
-  "generated": "2026-11-30T03:00:00+00:00",
+  "generated": "2026-11-30T04:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 60217.5,
+      "price": 60405.7,
       "funding": 5.10009049994e-05,
       "live": {
         "long": {
           "action": "持有",
           "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 59324.28,
-          "account_stop_25x": 59856.19,
-          "price": 60217.5
+          "trail_stop": 59307.69,
+          "account_stop_25x": 60043.27,
+          "price": 60405.7
         },
         "short": {
           "action": "平仓",
-          "reason": "现价已经升破吊灯止损；KDJ 的 K 上穿 D",
-          "trail_stop": 59851.62,
-          "account_stop_25x": 60578.81,
-          "price": 60217.5
+          "reason": "现价已经升破吊灯止损",
+          "trail_stop": 59868.21,
+          "account_stop_25x": 60768.13,
+          "price": 60405.7
         }
       },
       "score_hint": {
         "score": 5.0,
         "verdict": "做多",
-        "price": 60217.5
+        "price": 60405.7
       }
     },
     "ETH": {
-      "price": 1667.88,
+      "price": 1674.58,
       "funding": 1.32203860932e-05,
       "live": {
         "long": {
-          "action": "持有",
-          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 1627.01,
-          "account_stop_25x": 1657.87,
-          "price": 1667.88
+          "action": "减仓",
+          "reason": "价格新高而 RSI 没有新高",
+          "trail_stop": 1629.65,
+          "account_stop_25x": 1664.53,
+          "price": 1674.58
         },
         "short": {
           "action": "平仓",
-          "reason": "现价已经升破吊灯止损；KDJ 的 K 上穿 D",
-          "trail_stop": 1654.29,
-          "account_stop_25x": 1677.89,
-          "price": 1667.88
+          "reason": "现价已经升破吊灯止损",
+          "trail_stop": 1655.78,
+          "account_stop_25x": 1684.63,
+          "price": 1674.58
         }
       },
       "score_hint": {
         "score": 3.0,
         "verdict": "做多",
-        "price": 1667.88
+        "price": 1674.58
       }
     }
   }
