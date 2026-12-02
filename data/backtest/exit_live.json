@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-02T04:00:00+00:00",
+  "generated": "2026-12-02T07:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 59744.3,
+      "price": 59862.8,
       "funding": 8.38347577787e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 60049.49,
-          "account_stop_25x": 59385.83,
-          "price": 59744.3
+          "trail_stop": 60099.2,
+          "account_stop_25x": 59503.62,
+          "price": 59862.8
         },
         "short": {
           "action": "平仓",
-          "reason": "现价已经升破吊灯止损；价格新低而 RSI 没有新低；MACD 绿柱在缩短",
-          "trail_stop": 59266.81,
-          "account_stop_25x": 60102.77,
-          "price": 59744.3
-        }
-      },
-      "score_hint": {
-        "score": -5.0,
-        "verdict": "做空",
-        "price": 59744.3
-      }
-    },
-    "ETH": {
-      "price": 1660.13,
-      "funding": 5.65651952326e-05,
-      "live": {
-        "long": {
-          "action": "平仓",
-          "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1679.96,
-          "account_stop_25x": 1650.17,
-          "price": 1660.13
-        },
-        "short": {
-          "action": "减仓",
-          "reason": "MACD 绿柱在缩短",
-          "trail_stop": 1663.18,
-          "account_stop_25x": 1670.09,
-          "price": 1660.13
+          "reason": "现价已经升破吊灯止损；MACD 绿柱在缩短",
+          "trail_stop": 59217.1,
+          "account_stop_25x": 60221.98,
+          "price": 59862.8
         }
       },
       "score_hint": {
         "score": -3.0,
         "verdict": "做空",
-        "price": 1660.13
+        "price": 59862.8
+      }
+    },
+    "ETH": {
+      "price": 1667.46,
+      "funding": 5.65651952326e-05,
+      "live": {
+        "long": {
+          "action": "平仓",
+          "reason": "现价已经跌破吊灯止损",
+          "trail_stop": 1682.67,
+          "account_stop_25x": 1657.46,
+          "price": 1667.46
+        },
+        "short": {
+          "action": "平仓",
+          "reason": "现价已经升破吊灯止损；MACD 绿柱在缩短",
+          "trail_stop": 1660.47,
+          "account_stop_25x": 1677.46,
+          "price": 1667.46
+        }
+      },
+      "score_hint": {
+        "score": -3.0,
+        "verdict": "做空",
+        "price": 1667.46
       }
     }
   }
