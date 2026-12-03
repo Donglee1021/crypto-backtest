@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T03:00:00+00:00",
+  "generated": "2026-12-03T03:59:15.570490+00:00",
   "coins": {
     "BTC": {
       "price": 59292.2,
@@ -19,36 +19,26 @@
           "account_stop_25x": 59647.95,
           "price": 59292.2
         }
-      },
-      "score_hint": {
-        "score": -5.0,
-        "verdict": "做空",
-        "price": 59292.2
       }
     },
     "ETH": {
-      "price": 1659.19,
+      "price": 1662.37,
       "funding": 2.88742225775e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1682.46,
-          "account_stop_25x": 1649.23,
-          "price": 1659.19
+          "trail_stop": 1684.23,
+          "account_stop_25x": 1652.4,
+          "price": 1662.37
         },
         "short": {
           "action": "减仓",
           "reason": "MACD 绿柱在缩短",
-          "trail_stop": 1679.96,
-          "account_stop_25x": 1669.15,
-          "price": 1659.19
+          "trail_stop": 1678.19,
+          "account_stop_25x": 1672.34,
+          "price": 1662.37
         }
-      },
-      "score_hint": {
-        "score": -4.0,
-        "verdict": "做空",
-        "price": 1659.19
       }
     }
   }
