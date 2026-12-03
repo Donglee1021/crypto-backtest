@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-02T22:00:00+00:00",
+  "generated": "2026-12-03T01:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 59133.0,
-      "funding": 6.64988835483e-05,
+      "price": 59235.9,
+      "funding": 2.4951995154e-05,
       "live": {
         "long": {
           "action": "平仓",
-          "reason": "现价已经跌破吊灯止损；KDJ 的 K 下穿 D",
-          "trail_stop": 60100.77,
-          "account_stop_25x": 58778.2,
-          "price": 59133.0
+          "reason": "现价已经跌破吊灯止损",
+          "trail_stop": 60154.36,
+          "account_stop_25x": 58880.48,
+          "price": 59235.9
         },
         "short": {
           "action": "持有",
           "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 60140.03,
-          "account_stop_25x": 59487.8,
-          "price": 59133.0
+          "trail_stop": 60080.64,
+          "account_stop_25x": 59591.32,
+          "price": 59235.9
         }
       },
       "score_hint": {
         "score": -7.0,
         "verdict": "强烈做空",
-        "price": 59133.0
+        "price": 59235.9
       }
     },
     "ETH": {
-      "price": 1657.27,
-      "funding": 5.15929137389e-05,
+      "price": 1657.99,
+      "funding": 2.88742225775e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1682.95,
-          "account_stop_25x": 1647.33,
-          "price": 1657.27
+          "trail_stop": 1681.8,
+          "account_stop_25x": 1648.04,
+          "price": 1657.99
         },
         "short": {
           "action": "持有",
           "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 1690.55,
-          "account_stop_25x": 1667.21,
-          "price": 1657.27
+          "trail_stop": 1680.62,
+          "account_stop_25x": 1667.94,
+          "price": 1657.99
         }
       },
       "score_hint": {
-        "score": -9.0,
+        "score": -7.0,
         "verdict": "强烈做空",
-        "price": 1657.27
+        "price": 1657.99
       }
     }
   }
