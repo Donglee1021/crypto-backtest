@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-04T20:00:00+00:00",
+  "generated": "2026-12-04T21:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 48761.4,
+      "price": 48764.5,
       "funding": 7.46705166717e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 56425.59,
-          "account_stop_25x": 48468.83,
-          "price": 48761.4
+          "trail_stop": 56160.64,
+          "account_stop_25x": 48471.91,
+          "price": 48764.5
         },
         "short": {
-          "action": "持有",
-          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 51969.81,
-          "account_stop_25x": 49053.97,
-          "price": 48761.4
+          "action": "减仓",
+          "reason": "价格新低而 RSI 没有新低",
+          "trail_stop": 50932.36,
+          "account_stop_25x": 49057.09,
+          "price": 48764.5
         }
       },
       "score_hint": {
         "score": -4.0,
         "verdict": "做空",
-        "price": 48761.4
+        "price": 48764.5
       }
     },
     "ETH": {
-      "price": 1537.73,
+      "price": 1502.52,
       "funding": 1.92323026113e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1589.58,
-          "account_stop_25x": 1528.5,
-          "price": 1537.73
+          "trail_stop": 1582.13,
+          "account_stop_25x": 1493.5,
+          "price": 1502.52
         },
         "short": {
-          "action": "减仓",
-          "reason": "价格新低而 RSI 没有新低",
-          "trail_stop": 1561.58,
-          "account_stop_25x": 1546.96,
-          "price": 1537.73
+          "action": "持有",
+          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
+          "trail_stop": 1566.52,
+          "account_stop_25x": 1511.54,
+          "price": 1502.52
         }
       },
       "score_hint": {
-        "score": -10.0,
+        "score": -7.0,
         "verdict": "强烈做空",
-        "price": 1537.73
+        "price": 1502.52
       }
     }
   }
