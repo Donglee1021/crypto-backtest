@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-05T13:00:00+00:00",
+  "generated": "2026-12-05T14:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 41310.8,
+      "price": 42239.2,
       "funding": -2.56181124781e-05,
       "live": {
         "long": {
           "action": "平仓",
-          "reason": "现价已经跌破吊灯止损；KDJ 的 K 下穿 D",
-          "trail_stop": 50406.59,
-          "account_stop_25x": 41062.94,
-          "price": 41310.8
+          "reason": "现价已经跌破吊灯止损",
+          "trail_stop": 50326.26,
+          "account_stop_25x": 41985.76,
+          "price": 42239.2
         },
         "short": {
           "action": "减仓",
           "reason": "价格新低而 RSI 没有新低",
-          "trail_stop": 45780.91,
-          "account_stop_25x": 41558.66,
-          "price": 41310.8
+          "trail_stop": 45465.24,
+          "account_stop_25x": 42492.64,
+          "price": 42239.2
         }
       },
       "score_hint": {
-        "score": -8.0,
+        "score": -7.0,
         "verdict": "强烈做空",
-        "price": 41310.8
+        "price": 42239.2
       }
     },
     "ETH": {
-      "price": 1281.04,
+      "price": 1294.35,
       "funding": -8.0374676897e-06,
       "live": {
         "long": {
           "action": "平仓",
-          "reason": "现价已经跌破吊灯止损；放量且这根 K 线对着持仓",
-          "trail_stop": 1532.81,
-          "account_stop_25x": 1273.35,
-          "price": 1281.04
+          "reason": "现价已经跌破吊灯止损",
+          "trail_stop": 1527.71,
+          "account_stop_25x": 1286.58,
+          "price": 1294.35
         },
         "short": {
-          "action": "持有",
-          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 1395.11,
-          "account_stop_25x": 1288.73,
-          "price": 1281.04
+          "action": "减仓",
+          "reason": "价格新低而 RSI 没有新低",
+          "trail_stop": 1379.08,
+          "account_stop_25x": 1302.12,
+          "price": 1294.35
         }
       },
       "score_hint": {
         "score": -6.0,
         "verdict": "强烈做空",
-        "price": 1281.04
+        "price": 1294.35
       }
     }
   }
