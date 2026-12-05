@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-05T17:00:00+00:00",
+  "generated": "2026-12-05T18:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 43341.0,
+      "price": 44388.5,
       "funding": 2.91336015472e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 49921.25,
-          "account_stop_25x": 43080.95,
-          "price": 43341.0
+          "trail_stop": 49776.33,
+          "account_stop_25x": 44122.17,
+          "price": 44388.5
         },
         "short": {
-          "action": "减仓",
-          "reason": "KDJ 的 K 上穿 D",
-          "trail_stop": 45395.55,
-          "account_stop_25x": 43601.05,
-          "price": 43341.0
+          "action": "持有",
+          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
+          "trail_stop": 45540.47,
+          "account_stop_25x": 44654.83,
+          "price": 44388.5
         }
       },
       "score_hint": {
-        "score": -3.0,
-        "verdict": "做空",
-        "price": 43341.0
+        "score": -1.0,
+        "verdict": "观望",
+        "price": 44388.5
       }
     },
     "ETH": {
-      "price": 1313.36,
+      "price": 1356.72,
       "funding": -3.35711932675e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1528.6,
-          "account_stop_25x": 1305.48,
-          "price": 1313.36
+          "trail_stop": 1520.62,
+          "account_stop_25x": 1348.58,
+          "price": 1356.72
         },
         "short": {
-          "action": "持有",
-          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 1378.19,
-          "account_stop_25x": 1321.24,
-          "price": 1313.36
+          "action": "减仓",
+          "reason": "KDJ 的 K 上穿 D",
+          "trail_stop": 1386.17,
+          "account_stop_25x": 1364.86,
+          "price": 1356.72
         }
       },
       "score_hint": {
-        "score": -7.0,
-        "verdict": "强烈做空",
-        "price": 1313.36
+        "score": -2.0,
+        "verdict": "观望",
+        "price": 1356.72
       }
     }
   }
