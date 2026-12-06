@@ -1,29 +1,29 @@
 {
-  "generated": "2026-12-06T14:00:00+00:00",
+  "generated": "2026-12-06T15:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 46041.3,
+      "price": 45966.7,
       "funding": 1.29728568923e-05,
       "live": {
         "long": {
           "action": "平仓",
-          "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 49173.66,
-          "account_stop_25x": 45765.05,
-          "price": 46041.3
+          "reason": "现价已经跌破吊灯止损；KDJ 的 K 下穿 D",
+          "trail_stop": 48658.12,
+          "account_stop_25x": 45690.9,
+          "price": 45966.7
         },
         "short": {
           "action": "平仓",
           "reason": "现价已经升破吊灯止损",
-          "trail_stop": 43888.34,
-          "account_stop_25x": 46317.55,
-          "price": 46041.3
+          "trail_stop": 43822.68,
+          "account_stop_25x": 46242.5,
+          "price": 45966.7
         }
       },
       "score_hint": {
-        "score": 0.0,
+        "score": -1.0,
         "verdict": "观望",
-        "price": 46041.3
+        "price": 45966.7
       }
     },
     "ETH": {
