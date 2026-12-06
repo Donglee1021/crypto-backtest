@@ -27,28 +27,28 @@
       }
     },
     "ETH": {
-      "price": 1417.1,
+      "price": 1424.73,
       "funding": -7.6550200255e-05,
       "live": {
         "long": {
           "action": "平仓",
-          "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1505.84,
-          "account_stop_25x": 1408.6,
-          "price": 1417.1
+          "reason": "现价已经跌破吊灯止损；MACD 红柱在缩短",
+          "trail_stop": 1478.97,
+          "account_stop_25x": 1416.18,
+          "price": 1424.73
         },
         "short": {
           "action": "平仓",
           "reason": "现价已经升破吊灯止损",
-          "trail_stop": 1333.31,
-          "account_stop_25x": 1425.6,
-          "price": 1417.1
+          "trail_stop": 1332.36,
+          "account_stop_25x": 1433.28,
+          "price": 1424.73
         }
       },
       "score_hint": {
-        "score": -2.0,
+        "score": -1.0,
         "verdict": "观望",
-        "price": 1417.1
+        "price": 1424.73
       }
     }
   }
