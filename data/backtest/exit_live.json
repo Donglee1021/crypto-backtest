@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-07T12:00:00+00:00",
+  "generated": "2026-12-07T13:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 47570.1,
+      "price": 46867.1,
       "funding": -0.0001071829808715,
       "live": {
         "long": {
-          "action": "减仓",
-          "reason": "MACD 红柱在缩短",
-          "trail_stop": 46445.6,
-          "account_stop_25x": 47284.68,
-          "price": 47570.1
+          "action": "持有",
+          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
+          "trail_stop": 46428.93,
+          "account_stop_25x": 46585.9,
+          "price": 46867.1
         },
         "short": {
           "action": "平仓",
           "reason": "现价已经升破吊灯止损",
-          "trail_stop": 43063.6,
-          "account_stop_25x": 47855.52,
-          "price": 47570.1
+          "trail_stop": 43080.27,
+          "account_stop_25x": 47148.3,
+          "price": 46867.1
         }
       },
       "score_hint": {
-        "score": 1.0,
-        "verdict": "观望",
-        "price": 47570.1
+        "score": -7.0,
+        "verdict": "强烈做空",
+        "price": 46867.1
       }
     },
     "ETH": {
-      "price": 1478.2,
+      "price": 1463.81,
       "funding": -2.22698183948e-05,
       "live": {
         "long": {
-          "action": "减仓",
-          "reason": "MACD 红柱在缩短",
-          "trail_stop": 1452.23,
-          "account_stop_25x": 1469.33,
-          "price": 1478.2
+          "action": "持有",
+          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
+          "trail_stop": 1452.35,
+          "account_stop_25x": 1455.03,
+          "price": 1463.81
         },
         "short": {
           "action": "平仓",
           "reason": "现价已经升破吊灯止损",
-          "trail_stop": 1307.86,
-          "account_stop_25x": 1487.07,
-          "price": 1478.2
+          "trail_stop": 1307.74,
+          "account_stop_25x": 1472.59,
+          "price": 1463.81
         }
       },
       "score_hint": {
-        "score": 1.0,
-        "verdict": "观望",
-        "price": 1478.2
+        "score": -3.0,
+        "verdict": "做空",
+        "price": 1463.81
       }
     }
   }
