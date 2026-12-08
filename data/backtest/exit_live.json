@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-08T13:00:00+00:00",
+  "generated": "2026-12-08T15:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 47614.2,
+      "price": 46669.6,
       "funding": -1.35759321178e-05,
-      "live": {
-        "long": {
-          "action": "持有",
-          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 47017.84,
-          "account_stop_25x": 47328.51,
-          "price": 47614.2
-        },
-        "short": {
-          "action": "平仓",
-          "reason": "现价已经升破吊灯止损",
-          "trail_stop": 47232.36,
-          "account_stop_25x": 47899.89,
-          "price": 47614.2
-        }
-      },
-      "score_hint": {
-        "score": 1.0,
-        "verdict": "观望",
-        "price": 47614.2
-      }
-    },
-    "ETH": {
-      "price": 1449.71,
-      "funding": 2.1713781868e-06,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1466.73,
-          "account_stop_25x": 1441.01,
-          "price": 1449.71
+          "trail_stop": 46936.74,
+          "account_stop_25x": 46389.58,
+          "price": 46669.6
         },
         "short": {
           "action": "持有",
           "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 1458.71,
-          "account_stop_25x": 1458.41,
-          "price": 1449.71
+          "trail_stop": 47313.46,
+          "account_stop_25x": 46949.62,
+          "price": 46669.6
         }
       },
       "score_hint": {
-        "score": 2.0,
-        "verdict": "观望",
-        "price": 1449.71
+        "score": -6.0,
+        "verdict": "强烈做空",
+        "price": 46669.6
+      }
+    },
+    "ETH": {
+      "price": 1416.01,
+      "funding": 2.1713781868e-06,
+      "live": {
+        "long": {
+          "action": "平仓",
+          "reason": "现价已经跌破吊灯止损；放量且这根 K 线对着持仓",
+          "trail_stop": 1462.91,
+          "account_stop_25x": 1407.51,
+          "price": 1416.01
+        },
+        "short": {
+          "action": "持有",
+          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
+          "trail_stop": 1468.04,
+          "account_stop_25x": 1424.51,
+          "price": 1416.01
+        }
+      },
+      "score_hint": {
+        "score": -8.0,
+        "verdict": "强烈做空",
+        "price": 1416.01
       }
     }
   }
