@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-08T19:00:00+00:00",
+  "generated": "2026-12-08T20:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 47600.9,
+      "price": 47654.4,
       "funding": 5.592521334e-06,
       "live": {
         "long": {
           "action": "持有",
           "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 46853.14,
-          "account_stop_25x": 47315.29,
-          "price": 47600.9
+          "trail_stop": 46870.96,
+          "account_stop_25x": 47368.47,
+          "price": 47654.4
         },
         "short": {
           "action": "平仓",
-          "reason": "现价已经升破吊灯止损；MACD 绿柱在缩短；KDJ 的 K 上穿 D",
-          "trail_stop": 47397.06,
-          "account_stop_25x": 47886.51,
-          "price": 47600.9
+          "reason": "现价已经升破吊灯止损；MACD 绿柱在缩短",
+          "trail_stop": 47379.24,
+          "account_stop_25x": 47940.33,
+          "price": 47654.4
         }
       },
       "score_hint": {
-        "score": 4.0,
+        "score": 3.0,
         "verdict": "做多",
-        "price": 47600.9
+        "price": 47654.4
       }
     },
     "ETH": {
-      "price": 1439.02,
+      "price": 1434.23,
       "funding": 4.99542481568e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1463.38,
-          "account_stop_25x": 1430.39,
-          "price": 1439.02
+          "trail_stop": 1464.73,
+          "account_stop_25x": 1425.62,
+          "price": 1434.23
         },
         "short": {
-          "action": "平仓",
-          "reason": "MACD 绿柱在缩短；KDJ 的 K 上穿 D",
-          "trail_stop": 1459.6,
-          "account_stop_25x": 1447.65,
-          "price": 1439.02
+          "action": "减仓",
+          "reason": "MACD 绿柱在缩短",
+          "trail_stop": 1458.25,
+          "account_stop_25x": 1442.84,
+          "price": 1434.23
         }
       },
       "score_hint": {
-        "score": 1.0,
-        "verdict": "观望",
-        "price": 1439.02
+        "score": -4.0,
+        "verdict": "做空",
+        "price": 1434.23
       }
     }
   }
