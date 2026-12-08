@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-08T15:00:00+00:00",
+  "generated": "2026-12-08T17:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 46669.6,
-      "funding": -1.35759321178e-05,
+      "price": 46266.3,
+      "funding": 5.592521334e-06,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 46936.74,
-          "account_stop_25x": 46389.58,
-          "price": 46669.6
+          "trail_stop": 46977.29,
+          "account_stop_25x": 45988.7,
+          "price": 46266.3
         },
         "short": {
           "action": "持有",
           "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 47313.46,
-          "account_stop_25x": 46949.62,
-          "price": 46669.6
+          "trail_stop": 47272.91,
+          "account_stop_25x": 46543.9,
+          "price": 46266.3
         }
       },
       "score_hint": {
-        "score": -6.0,
-        "verdict": "强烈做空",
-        "price": 46669.6
+        "score": -3.0,
+        "verdict": "做空",
+        "price": 46266.3
       }
     },
     "ETH": {
-      "price": 1416.01,
-      "funding": 2.1713781868e-06,
+      "price": 1408.11,
+      "funding": 4.99542481568e-05,
       "live": {
         "long": {
           "action": "平仓",
-          "reason": "现价已经跌破吊灯止损；放量且这根 K 线对着持仓",
-          "trail_stop": 1462.91,
-          "account_stop_25x": 1407.51,
-          "price": 1416.01
+          "reason": "现价已经跌破吊灯止损",
+          "trail_stop": 1464.96,
+          "account_stop_25x": 1399.66,
+          "price": 1408.11
         },
         "short": {
           "action": "持有",
           "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 1468.04,
-          "account_stop_25x": 1424.51,
-          "price": 1416.01
+          "trail_stop": 1458.02,
+          "account_stop_25x": 1416.56,
+          "price": 1408.11
         }
       },
       "score_hint": {
-        "score": -8.0,
-        "verdict": "强烈做空",
-        "price": 1416.01
+        "score": -5.0,
+        "verdict": "做空",
+        "price": 1408.11
       }
     }
   }
