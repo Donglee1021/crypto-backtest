@@ -1,54 +1,44 @@
 {
-  "generated": "2026-12-15T03:00:00+00:00",
+  "generated": "2026-12-15T20:35:30.154788+00:00",
   "coins": {
     "BTC": {
-      "price": 45232.2,
-      "funding": 1.08444109796e-05,
-      "live": {
-        "long": {
-          "action": "平仓",
-          "reason": "现价已经跌破吊灯止损；KDJ 的 K 下穿 D",
-          "trail_stop": 47322.05,
-          "account_stop_25x": 44960.81,
-          "price": 45232.2
-        },
-        "short": {
-          "action": "持有",
-          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 46431.45,
-          "account_stop_25x": 45503.59,
-          "price": 45232.2
-        }
-      },
-      "score_hint": {
-        "score": -5.0,
-        "verdict": "做空",
-        "price": 45232.2
-      }
-    },
-    "ETH": {
-      "price": 1381.34,
-      "funding": -4.71223535753e-05,
+      "price": 45454.0,
+      "funding": 3.64872162892e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1448.12,
-          "account_stop_25x": 1373.05,
-          "price": 1381.34
+          "trail_stop": 46316.66,
+          "account_stop_25x": 45181.28,
+          "price": 45454.0
         },
         "short": {
-          "action": "减仓",
-          "reason": "MACD 绿柱在缩短",
-          "trail_stop": 1414.34,
-          "account_stop_25x": 1389.63,
-          "price": 1381.34
+          "action": "平仓",
+          "reason": "现价已经升破吊灯止损",
+          "trail_stop": 45366.74,
+          "account_stop_25x": 45726.72,
+          "price": 45454.0
         }
-      },
-      "score_hint": {
-        "score": -3.0,
-        "verdict": "做空",
-        "price": 1381.34
+      }
+    },
+    "ETH": {
+      "price": 1407.68,
+      "funding": 1.975495782e-07,
+      "live": {
+        "long": {
+          "action": "平仓",
+          "reason": "现价已经跌破吊灯止损",
+          "trail_stop": 1437.85,
+          "account_stop_25x": 1399.23,
+          "price": 1407.68
+        },
+        "short": {
+          "action": "平仓",
+          "reason": "现价已经升破吊灯止损；KDJ 的 K 上穿 D",
+          "trail_stop": 1402.1,
+          "account_stop_25x": 1416.13,
+          "price": 1407.68
+        }
       }
     }
   }
