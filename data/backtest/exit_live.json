@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-16T00:00:00+00:00",
+  "generated": "2026-12-16T12:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 44281.3,
-      "funding": 6.38069720098e-05,
+      "price": 43948.8,
+      "funding": -9.3278118793e-06,
       "live": {
         "long": {
           "action": "平仓",
-          "reason": "现价已经跌破吊灯止损；MACD 红柱在缩短",
-          "trail_stop": 46315.53,
-          "account_stop_25x": 44015.61,
-          "price": 44281.3
+          "reason": "现价已经跌破吊灯止损",
+          "trail_stop": 45672.98,
+          "account_stop_25x": 43685.11,
+          "price": 43948.8
         },
         "short": {
           "action": "持有",
           "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 45336.37,
-          "account_stop_25x": 44546.99,
-          "price": 44281.3
+          "trail_stop": 44977.52,
+          "account_stop_25x": 44212.49,
+          "price": 43948.8
         }
       },
       "score_hint": {
         "score": -7.0,
         "verdict": "强烈做空",
-        "price": 44281.3
+        "price": 43948.8
       }
     },
     "ETH": {
-      "price": 1380.53,
-      "funding": 5.72910293193e-05,
+      "price": 1375.27,
+      "funding": 4.36713343157e-05,
       "live": {
         "long": {
           "action": "平仓",
-          "reason": "现价已经跌破吊灯止损；MACD 红柱在缩短",
-          "trail_stop": 1439.84,
-          "account_stop_25x": 1372.25,
-          "price": 1380.53
+          "reason": "现价已经跌破吊灯止损",
+          "trail_stop": 1425.32,
+          "account_stop_25x": 1367.02,
+          "price": 1375.27
         },
         "short": {
           "action": "持有",
           "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 1400.11,
-          "account_stop_25x": 1388.81,
-          "price": 1380.53
+          "trail_stop": 1398.93,
+          "account_stop_25x": 1383.52,
+          "price": 1375.27
         }
       },
       "score_hint": {
         "score": -7.0,
         "verdict": "强烈做空",
-        "price": 1380.53
+        "price": 1375.27
       }
     }
   }
