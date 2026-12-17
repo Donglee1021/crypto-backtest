@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-17T09:00:00+00:00",
+  "generated": "2026-12-17T16:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 44880.2,
-      "funding": 6.11524511558e-05,
+      "price": 45514.6,
+      "funding": 5.90258748552e-05,
       "live": {
         "long": {
           "action": "平仓",
-          "reason": "MACD 红柱在缩短；KDJ 的 K 下穿 D",
-          "trail_stop": 44680.31,
-          "account_stop_25x": 44610.92,
-          "price": 44880.2
+          "reason": "价格新高而 RSI 没有新高；KDJ 的 K 下穿 D",
+          "trail_stop": 44580.33,
+          "account_stop_25x": 45241.51,
+          "price": 45514.6
         },
         "short": {
           "action": "平仓",
           "reason": "现价已经升破吊灯止损",
-          "trail_stop": 43936.09,
-          "account_stop_25x": 45149.48,
-          "price": 44880.2
+          "trail_stop": 44185.97,
+          "account_stop_25x": 45787.69,
+          "price": 45514.6
         }
       },
       "score_hint": {
-        "score": -1.0,
+        "score": 0.0,
         "verdict": "观望",
-        "price": 44880.2
+        "price": 45514.6
       }
     },
     "ETH": {
-      "price": 1402.5,
-      "funding": 3.27489386689e-05,
+      "price": 1466.28,
+      "funding": 0.0001,
       "live": {
         "long": {
-          "action": "平仓",
-          "reason": "价格新高而 RSI 没有新高；MACD 红柱在缩短",
-          "trail_stop": 1378.7,
-          "account_stop_25x": 1394.09,
-          "price": 1402.5
+          "action": "减仓",
+          "reason": "放量且这根 K 线对着持仓",
+          "trail_stop": 1434.21,
+          "account_stop_25x": 1457.48,
+          "price": 1466.28
         },
         "short": {
           "action": "平仓",
           "reason": "现价已经升破吊灯止损",
-          "trail_stop": 1346.32,
-          "account_stop_25x": 1410.91,
-          "price": 1402.5
+          "trail_stop": 1362.86,
+          "account_stop_25x": 1475.08,
+          "price": 1466.28
         }
       },
       "score_hint": {
-        "score": 1.0,
+        "score": 0.0,
         "verdict": "观望",
-        "price": 1402.5
+        "price": 1466.28
       }
     }
   }
