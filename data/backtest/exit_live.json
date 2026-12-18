@@ -1,44 +1,54 @@
 {
-  "generated": "2026-12-18T06:56:00.751692+00:00",
+  "generated": "2026-12-18T08:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 44810.4,
-      "funding": 5.19994429449e-05,
+      "price": 44800.2,
+      "funding": -1.31120806986e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 44829.48,
-          "account_stop_25x": 44541.54,
-          "price": 44810.4
+          "trail_stop": 44938.76,
+          "account_stop_25x": 44531.4,
+          "price": 44800.2
         },
         "short": {
           "action": "平仓",
-          "reason": "现价已经升破吊灯止损",
-          "trail_stop": 44121.72,
-          "account_stop_25x": 45079.26,
-          "price": 44810.4
+          "reason": "现价已经升破吊灯止损；MACD 绿柱在缩短；KDJ 的 K 上穿 D",
+          "trail_stop": 44012.44,
+          "account_stop_25x": 45069.0,
+          "price": 44800.2
         }
+      },
+      "score_hint": {
+        "score": -2.0,
+        "verdict": "观望",
+        "price": 44800.2
       }
     },
     "ETH": {
-      "price": 1432.83,
-      "funding": 4.70350506251e-05,
+      "price": 1430.87,
+      "funding": -5.84178526154e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1450.31,
-          "account_stop_25x": 1424.23,
-          "price": 1432.83
+          "trail_stop": 1454.94,
+          "account_stop_25x": 1422.28,
+          "price": 1430.87
         },
         "short": {
           "action": "平仓",
-          "reason": "现价已经升破吊灯止损",
-          "trail_stop": 1360.86,
-          "account_stop_25x": 1441.43,
-          "price": 1432.83
+          "reason": "现价已经升破吊灯止损；MACD 绿柱在缩短",
+          "trail_stop": 1356.23,
+          "account_stop_25x": 1439.46,
+          "price": 1430.87
         }
+      },
+      "score_hint": {
+        "score": -4.0,
+        "verdict": "做空",
+        "price": 1430.87
       }
     }
   }
