@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-19T19:00:00+00:00",
+  "generated": "2026-12-19T22:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 46843.7,
+      "price": 47143.5,
       "funding": 4.06048858184e-05,
       "live": {
         "long": {
           "action": "持有",
           "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 46270.01,
-          "account_stop_25x": 46562.64,
-          "price": 46843.7
+          "trail_stop": 46358.81,
+          "account_stop_25x": 46860.64,
+          "price": 47143.5
         },
         "short": {
           "action": "平仓",
-          "reason": "现价已经升破吊灯止损",
-          "trail_stop": 45005.99,
-          "account_stop_25x": 47124.76,
-          "price": 46843.7
+          "reason": "现价已经升破吊灯止损；MACD 绿柱在缩短",
+          "trail_stop": 44917.19,
+          "account_stop_25x": 47426.36,
+          "price": 47143.5
         }
       },
       "score_hint": {
-        "score": -1.0,
-        "verdict": "观望",
-        "price": 46843.7
+        "score": 5.0,
+        "verdict": "做多",
+        "price": 47143.5
       }
     },
     "ETH": {
-      "price": 1544.4,
+      "price": 1561.72,
       "funding": 6.09948375556e-05,
       "live": {
         "long": {
           "action": "持有",
           "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 1536.12,
-          "account_stop_25x": 1535.13,
-          "price": 1544.4
+          "trail_stop": 1540.09,
+          "account_stop_25x": 1552.35,
+          "price": 1561.72
         },
         "short": {
           "action": "平仓",
-          "reason": "现价已经升破吊灯止损",
-          "trail_stop": 1467.32,
-          "account_stop_25x": 1553.67,
-          "price": 1544.4
+          "reason": "现价已经升破吊灯止损；MACD 绿柱在缩短",
+          "trail_stop": 1463.35,
+          "account_stop_25x": 1571.09,
+          "price": 1561.72
         }
       },
       "score_hint": {
-        "score": -2.0,
-        "verdict": "观望",
-        "price": 1544.4
+        "score": 7.0,
+        "verdict": "强烈做多",
+        "price": 1561.72
       }
     }
   }
