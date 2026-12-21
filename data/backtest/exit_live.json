@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-20T23:00:00+00:00",
+  "generated": "2026-12-21T05:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 45954.3,
-      "funding": 4.39148416772e-05,
+      "price": 45661.1,
+      "funding": 2.83204548449e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 46233.18,
-          "account_stop_25x": 45678.57,
-          "price": 45954.3
+          "trail_stop": 46166.49,
+          "account_stop_25x": 45387.13,
+          "price": 45661.1
         },
         "short": {
-          "action": "持有",
-          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 46836.62,
-          "account_stop_25x": 46230.03,
-          "price": 45954.3
+          "action": "减仓",
+          "reason": "价格新低而 RSI 没有新低",
+          "trail_stop": 46621.51,
+          "account_stop_25x": 45935.07,
+          "price": 45661.1
         }
       },
       "score_hint": {
-        "score": -4.0,
-        "verdict": "做空",
-        "price": 45954.3
+        "score": -7.0,
+        "verdict": "强烈做空",
+        "price": 45661.1
       }
     },
     "ETH": {
-      "price": 1524.71,
-      "funding": 1.89756840422e-05,
+      "price": 1509.05,
+      "funding": 5.2859518704e-06,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1538.75,
-          "account_stop_25x": 1515.56,
-          "price": 1524.71
+          "trail_stop": 1537.47,
+          "account_stop_25x": 1500.0,
+          "price": 1509.05
         },
         "short": {
           "action": "持有",
           "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 1563.5,
-          "account_stop_25x": 1533.86,
-          "price": 1524.71
+          "trail_stop": 1544.2,
+          "account_stop_25x": 1518.1,
+          "price": 1509.05
         }
       },
       "score_hint": {
         "score": -1.0,
         "verdict": "观望",
-        "price": 1524.71
+        "price": 1509.05
       }
     }
   }
