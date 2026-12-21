@@ -1,44 +1,54 @@
 {
-  "generated": "2026-12-21T07:26:41.531670+00:00",
+  "generated": "2026-12-21T14:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 45842.0,
-      "funding": 2.83204548449e-05,
+      "price": 45047.8,
+      "funding": 6.25419337919e-05,
       "live": {
         "long": {
           "action": "平仓",
-          "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 46203.36,
-          "account_stop_25x": 45566.95,
-          "price": 45842.0
+          "reason": "现价已经跌破吊灯止损；放量且这根 K 线对着持仓",
+          "trail_stop": 46248.98,
+          "account_stop_25x": 44777.51,
+          "price": 45047.8
         },
         "short": {
           "action": "平仓",
-          "reason": "MACD 绿柱在缩短；KDJ 的 K 上穿 D",
-          "trail_stop": 46584.64,
-          "account_stop_25x": 46117.05,
-          "price": 45842.0
+          "reason": "价格新低而 RSI 没有新低；MACD 绿柱在缩短；KDJ 的 K 上穿 D",
+          "trail_stop": 45878.02,
+          "account_stop_25x": 45318.09,
+          "price": 45047.8
         }
+      },
+      "score_hint": {
+        "score": -6.0,
+        "verdict": "强烈做空",
+        "price": 45047.8
       }
     },
     "ETH": {
-      "price": 1518.11,
-      "funding": 5.2859518704e-06,
+      "price": 1478.75,
+      "funding": 3.20000713352e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1539.22,
-          "account_stop_25x": 1509.0,
-          "price": 1518.11
+          "trail_stop": 1534.78,
+          "account_stop_25x": 1469.88,
+          "price": 1478.75
         },
         "short": {
-          "action": "平仓",
-          "reason": "MACD 绿柱在缩短；KDJ 的 K 上穿 D",
-          "trail_stop": 1542.45,
-          "account_stop_25x": 1527.22,
-          "price": 1518.11
+          "action": "持有",
+          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
+          "trail_stop": 1518.54,
+          "account_stop_25x": 1487.62,
+          "price": 1478.75
         }
+      },
+      "score_hint": {
+        "score": -8.0,
+        "verdict": "强烈做空",
+        "price": 1478.75
       }
     }
   }
