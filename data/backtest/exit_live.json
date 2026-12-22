@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-21T22:00:00+00:00",
+  "generated": "2026-12-22T03:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 44895.3,
-      "funding": -1.2811971293e-06,
+      "price": 45452.9,
+      "funding": -1.70216747695e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 46337.23,
-          "account_stop_25x": 44625.93,
-          "price": 44895.3
-        },
-        "short": {
-          "action": "减仓",
-          "reason": "KDJ 的 K 上穿 D",
-          "trail_stop": 45573.77,
-          "account_stop_25x": 45164.67,
-          "price": 44895.3
-        }
-      },
-      "score_hint": {
-        "score": -5.0,
-        "verdict": "做空",
-        "price": 44895.3
-      }
-    },
-    "ETH": {
-      "price": 1476.59,
-      "funding": 1.9347615855e-05,
-      "live": {
-        "long": {
-          "action": "平仓",
-          "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1540.4,
-          "account_stop_25x": 1467.73,
-          "price": 1476.59
+          "trail_stop": 46344.61,
+          "account_stop_25x": 45180.18,
+          "price": 45452.9
         },
         "short": {
           "action": "持有",
           "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 1501.72,
-          "account_stop_25x": 1485.45,
-          "price": 1476.59
+          "trail_stop": 45566.39,
+          "account_stop_25x": 45725.62,
+          "price": 45452.9
         }
       },
       "score_hint": {
-        "score": -3.0,
-        "verdict": "做空",
-        "price": 1476.59
+        "score": 3.0,
+        "verdict": "做多",
+        "price": 45452.9
+      }
+    },
+    "ETH": {
+      "price": 1503.41,
+      "funding": 3.33437978967e-05,
+      "live": {
+        "long": {
+          "action": "平仓",
+          "reason": "现价已经跌破吊灯止损",
+          "trail_stop": 1539.91,
+          "account_stop_25x": 1494.39,
+          "price": 1503.41
+        },
+        "short": {
+          "action": "平仓",
+          "reason": "现价已经升破吊灯止损",
+          "trail_stop": 1502.21,
+          "account_stop_25x": 1512.43,
+          "price": 1503.41
+        }
+      },
+      "score_hint": {
+        "score": 4.0,
+        "verdict": "做多",
+        "price": 1503.41
       }
     }
   }
