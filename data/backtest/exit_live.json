@@ -1,44 +1,54 @@
 {
-  "generated": "2026-12-22T07:45:04.156281+00:00",
+  "generated": "2026-12-22T11:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 44830.2,
-      "funding": -1.70216747695e-05,
-      "live": {
-        "long": {
-          "action": "平仓",
-          "reason": "现价已经跌破吊灯止损；MACD 红柱在缩短",
-          "trail_stop": 46231.37,
-          "account_stop_25x": 44561.22,
-          "price": 44830.2
-        },
-        "short": {
-          "action": "持有",
-          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 45679.63,
-          "account_stop_25x": 45099.18,
-          "price": 44830.2
-        }
-      }
-    },
-    "ETH": {
-      "price": 1454.66,
-      "funding": 3.33437978967e-05,
+      "price": 45594.0,
+      "funding": 1.12667922372e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1533.56,
-          "account_stop_25x": 1445.93,
-          "price": 1454.66
+          "trail_stop": 46174.02,
+          "account_stop_25x": 45320.44,
+          "price": 45594.0
         },
         "short": {
           "action": "持有",
           "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 1499.44,
-          "account_stop_25x": 1463.39,
-          "price": 1454.66
+          "trail_stop": 45736.98,
+          "account_stop_25x": 45867.56,
+          "price": 45594.0
         }
+      },
+      "score_hint": {
+        "score": 2.0,
+        "verdict": "观望",
+        "price": 45594.0
+      }
+    },
+    "ETH": {
+      "price": 1478.14,
+      "funding": 2.93673618982e-05,
+      "live": {
+        "long": {
+          "action": "平仓",
+          "reason": "现价已经跌破吊灯止损",
+          "trail_stop": 1531.03,
+          "account_stop_25x": 1469.27,
+          "price": 1478.14
+        },
+        "short": {
+          "action": "持有",
+          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
+          "trail_stop": 1497.97,
+          "account_stop_25x": 1487.01,
+          "price": 1478.14
+        }
+      },
+      "score_hint": {
+        "score": -2.0,
+        "verdict": "观望",
+        "price": 1478.14
       }
     }
   }
