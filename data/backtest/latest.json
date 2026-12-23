@@ -1,87 +1,87 @@
 {
-  "generated": "2026-12-22T19:00:00+00:00",
+  "generated": "2026-12-23T00:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 45293.3,
-      "funding": 6.46769480443e-05,
-      "fng": 12,
+      "price": 48024.7,
+      "funding": 0.0001,
+      "fng": 10,
       "horizons": {
         "15分钟": {
-          "score": -4.0,
-          "verdict": "做空",
-          "price": 45293.3
+          "score": 5.0,
+          "verdict": "做多",
+          "price": 48024.7
         },
         "1小时": {
-          "score": -2.0,
-          "verdict": "观望",
-          "price": 45293.3
+          "score": 7.0,
+          "verdict": "强烈做多",
+          "price": 48024.7
         },
         "4小时": {
-          "score": -4.0,
-          "verdict": "做空",
-          "price": 45293.3
+          "score": 2.0,
+          "verdict": "观望",
+          "price": 48024.7
         },
         "日线": {
-          "score": -5.0,
-          "verdict": "做空",
-          "price": 45293.3
+          "score": -1.0,
+          "verdict": "观望",
+          "price": 48024.7
         },
         "超短线": {
-          "score": -5.1,
-          "verdict": "偏空",
-          "price": 45293.3
+          "score": 0.7,
+          "verdict": "观望",
+          "price": 48024.7
         },
         "中线": {
-          "score": -3.4,
-          "verdict": "观望",
-          "price": 45293.3
+          "score": 3.7,
+          "verdict": "偏多",
+          "price": 48024.7
         },
         "长线": {
-          "score": -3.7,
+          "score": -2.8,
           "verdict": "观望",
-          "price": 45293.3
+          "price": 48024.7
         }
       }
     },
     "ETH": {
-      "price": 1475.57,
-      "funding": 5.8084444373e-06,
-      "fng": 12,
+      "price": 1546.29,
+      "funding": 8.90982177677e-05,
+      "fng": 10,
       "horizons": {
         "15分钟": {
-          "score": 2.0,
-          "verdict": "观望",
-          "price": 1475.57
+          "score": 5.0,
+          "verdict": "做多",
+          "price": 1546.29
         },
         "1小时": {
-          "score": 4.0,
-          "verdict": "做多",
-          "price": 1475.57
+          "score": 7.0,
+          "verdict": "强烈做多",
+          "price": 1546.29
         },
         "4小时": {
-          "score": -2.0,
-          "verdict": "观望",
-          "price": 1475.57
+          "score": 4.0,
+          "verdict": "做多",
+          "price": 1546.29
         },
         "日线": {
-          "score": -3.0,
-          "verdict": "做空",
-          "price": 1475.57
+          "score": 2.0,
+          "verdict": "观望",
+          "price": 1546.29
         },
         "超短线": {
-          "score": -2.6,
-          "verdict": "偏空",
-          "price": 1475.57
+          "score": 2.5,
+          "verdict": "偏多",
+          "price": 1546.29
         },
         "中线": {
-          "score": -2.1,
-          "verdict": "观望",
-          "price": 1475.57
+          "score": 4.7,
+          "verdict": "偏多",
+          "price": 1546.29
         },
         "长线": {
-          "score": -3.7,
+          "score": -1.0,
           "verdict": "观望",
-          "price": 1475.57
+          "price": 1546.29
         }
       }
     }
