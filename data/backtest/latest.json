@@ -1,10 +1,9 @@
 {
-  "generated": "2026-12-23T07:00:00+00:00",
+  "generated": "2026-12-23T07:24:21.714210+00:00",
   "coins": {
     "BTC": {
       "price": 47250.0,
-      "funding": 0.0001,
-      "fng": 10,
+      "funding_points": 90,
       "horizons": {
         "15分钟": {
           "score": 8.0,
@@ -41,16 +40,16 @@
           "verdict": "观望",
           "price": 47250.0
         }
-      }
+      },
+      "fng": 10
     },
     "ETH": {
       "price": 1522.42,
-      "funding": 8.90982177677e-05,
-      "fng": 10,
+      "funding_points": 90,
       "horizons": {
         "15分钟": {
-          "score": 4.0,
-          "verdict": "做多",
+          "score": 8.0,
+          "verdict": "强烈做多",
           "price": 1522.42
         },
         "1小时": {
@@ -69,7 +68,7 @@
           "price": 1522.42
         },
         "超短线": {
-          "score": 0.3,
+          "score": 0.4,
           "verdict": "观望",
           "price": 1522.42
         },
@@ -83,8 +82,8 @@
           "verdict": "观望",
           "price": 1522.42
         }
-      }
+      },
+      "fng": 10
     }
-  },
-  "backtest_generated": null
+  }
 }

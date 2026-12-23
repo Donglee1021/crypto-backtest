@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T07:00:00+00:00",
+  "generated": "2026-12-23T07:26:06.583874+00:00",
   "coins": {
     "BTC": {
       "price": 47250.0,
@@ -19,11 +19,6 @@
           "account_stop_25x": 47533.5,
           "price": 47250.0
         }
-      },
-      "score_hint": {
-        "score": 5.0,
-        "verdict": "做多",
-        "price": 47250.0
       }
     },
     "ETH": {
@@ -44,11 +39,6 @@
           "account_stop_25x": 1531.55,
           "price": 1522.42
         }
-      },
-      "score_hint": {
-        "score": 5.0,
-        "verdict": "做多",
-        "price": 1522.42
       }
     }
   }
