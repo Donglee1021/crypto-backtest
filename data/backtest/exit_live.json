@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-24T10:00:00+00:00",
+  "generated": "2026-12-24T17:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 48226.8,
-      "funding": 3.07730378773e-05,
-      "live": {
-        "long": {
-          "action": "平仓",
-          "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 48399.67,
-          "account_stop_25x": 47937.44,
-          "price": 48226.8
-        },
-        "short": {
-          "action": "平仓",
-          "reason": "现价已经升破吊灯止损",
-          "trail_stop": 46106.23,
-          "account_stop_25x": 48516.16,
-          "price": 48226.8
-        }
-      },
-      "score_hint": {
-        "score": 5.0,
-        "verdict": "做多",
-        "price": 48226.8
-      }
-    },
-    "ETH": {
-      "price": 1572.78,
-      "funding": 7.19159055292e-05,
+      "price": 49776.1,
+      "funding": 0.0001,
       "live": {
         "long": {
           "action": "持有",
           "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 1541.13,
-          "account_stop_25x": 1563.34,
-          "price": 1572.78
+          "trail_stop": 48542.87,
+          "account_stop_25x": 49477.44,
+          "price": 49776.1
+        },
+        "short": {
+          "action": "平仓",
+          "reason": "现价已经升破吊灯止损；KDJ 的 K 上穿 D",
+          "trail_stop": 46355.13,
+          "account_stop_25x": 50074.76,
+          "price": 49776.1
+        }
+      },
+      "score_hint": {
+        "score": 6.0,
+        "verdict": "强烈做多",
+        "price": 49776.1
+      }
+    },
+    "ETH": {
+      "price": 1581.63,
+      "funding": 7.428275297e-05,
+      "live": {
+        "long": {
+          "action": "减仓",
+          "reason": "MACD 红柱在缩短",
+          "trail_stop": 1554.98,
+          "account_stop_25x": 1572.14,
+          "price": 1581.63
         },
         "short": {
           "action": "平仓",
           "reason": "现价已经升破吊灯止损",
-          "trail_stop": 1499.02,
-          "account_stop_25x": 1582.22,
-          "price": 1572.78
+          "trail_stop": 1504.42,
+          "account_stop_25x": 1591.12,
+          "price": 1581.63
         }
       },
       "score_hint": {
-        "score": 5.0,
+        "score": 3.0,
         "verdict": "做多",
-        "price": 1572.78
+        "price": 1581.63
       }
     }
   }
