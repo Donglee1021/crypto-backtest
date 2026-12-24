@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-23T21:00:00+00:00",
+  "generated": "2026-12-24T02:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 47176.3,
+      "price": 47089.1,
+      "funding": 6.48137298068e-05,
+      "live": {
+        "long": {
+          "action": "平仓",
+          "reason": "现价已经跌破吊灯止损",
+          "trail_stop": 48335.28,
+          "account_stop_25x": 46806.57,
+          "price": 47089.1
+        },
+        "short": {
+          "action": "平仓",
+          "reason": "现价已经升破吊灯止损；MACD 绿柱在缩短",
+          "trail_stop": 45851.62,
+          "account_stop_25x": 47371.63,
+          "price": 47089.1
+        }
+      },
+      "score_hint": {
+        "score": 4.0,
+        "verdict": "做多",
+        "price": 47089.1
+      }
+    },
+    "ETH": {
+      "price": 1530.51,
       "funding": 0.0001,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 48187.41,
-          "account_stop_25x": 46893.24,
-          "price": 47176.3
+          "trail_stop": 1538.81,
+          "account_stop_25x": 1521.33,
+          "price": 1530.51
         },
         "short": {
           "action": "平仓",
-          "reason": "现价已经升破吊灯止损；MACD 绿柱在缩短",
-          "trail_stop": 45999.49,
-          "account_stop_25x": 47459.36,
-          "price": 47176.3
+          "reason": "现价已经升破吊灯止损",
+          "trail_stop": 1489.81,
+          "account_stop_25x": 1539.69,
+          "price": 1530.51
         }
       },
       "score_hint": {
-        "score": 7.0,
+        "score": 9.0,
         "verdict": "强烈做多",
-        "price": 47176.3
-      }
-    },
-    "ETH": {
-      "price": 1522.4,
-      "funding": 3.91440926201e-05,
-      "live": {
-        "long": {
-          "action": "平仓",
-          "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1537.92,
-          "account_stop_25x": 1513.27,
-          "price": 1522.4
-        },
-        "short": {
-          "action": "平仓",
-          "reason": "现价已经升破吊灯止损；MACD 绿柱在缩短",
-          "trail_stop": 1490.7,
-          "account_stop_25x": 1531.53,
-          "price": 1522.4
-        }
-      },
-      "score_hint": {
-        "score": 7.0,
-        "verdict": "强烈做多",
-        "price": 1522.4
+        "price": 1530.51
       }
     }
   }
