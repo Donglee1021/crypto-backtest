@@ -1,27 +1,41 @@
 {
   "items": [
     {
-      "ts": "2026-12-24T06:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "4小时",
-      "score": 4.0,
+      "ts": "2026-12-24T10:00:00+00:00",
+      "coin": "BTC",
+      "horizon": "15分钟",
+      "score": 5.0,
       "verdict": "做多",
-      "price": 1544.01,
-      "ret_1h": -0.242,
+      "price": 48226.8,
+      "ret_1h": null,
       "ret_4h": null,
       "ret_24h": null,
-      "hit_1h": false,
+      "hit_1h": null,
       "hit_4h": null,
       "hit_24h": null
     },
     {
-      "ts": "2026-12-24T06:00:00+00:00",
+      "ts": "2026-12-24T10:00:00+00:00",
+      "coin": "BTC",
+      "horizon": "1小时",
+      "score": 5.0,
+      "verdict": "做多",
+      "price": 48226.8,
+      "ret_1h": null,
+      "ret_4h": null,
+      "ret_24h": null,
+      "hit_1h": null,
+      "hit_4h": null,
+      "hit_24h": null
+    },
+    {
+      "ts": "2026-12-24T10:00:00+00:00",
       "coin": "BTC",
       "horizon": "4小时",
-      "score": 1.0,
-      "verdict": "观望",
-      "price": 47716.2,
-      "ret_1h": -0.238,
+      "score": 5.0,
+      "verdict": "做多",
+      "price": 48226.8,
+      "ret_1h": null,
       "ret_4h": null,
       "ret_24h": null,
       "hit_1h": null,
@@ -29,55 +43,13 @@
       "hit_24h": null
     },
     {
-      "ts": "2026-12-24T06:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "超短线",
-      "score": 5.3,
-      "verdict": "偏多",
-      "price": 1544.01,
-      "ret_1h": -0.242,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": false,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T06:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "15分钟",
-      "score": 8.0,
-      "verdict": "强烈做多",
-      "price": 1544.01,
-      "ret_1h": -0.242,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": false,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T06:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "1小时",
-      "score": 8.0,
-      "verdict": "强烈做多",
-      "price": 1544.01,
-      "ret_1h": -0.242,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": false,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T06:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "长线",
+      "ts": "2026-12-24T10:00:00+00:00",
+      "coin": "BTC",
+      "horizon": "日线",
       "score": -1.0,
       "verdict": "观望",
-      "price": 1544.01,
-      "ret_1h": -0.242,
+      "price": 48226.8,
+      "ret_1h": null,
       "ret_4h": null,
       "ret_24h": null,
       "hit_1h": null,
@@ -85,13 +57,13 @@
       "hit_24h": null
     },
     {
-      "ts": "2026-12-24T06:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "日线",
-      "score": 2.0,
-      "verdict": "观望",
-      "price": 1544.01,
-      "ret_1h": -0.242,
+      "ts": "2026-12-24T10:00:00+00:00",
+      "coin": "BTC",
+      "horizon": "超短线",
+      "score": 2.5,
+      "verdict": "偏多",
+      "price": 48226.8,
+      "ret_1h": null,
       "ret_4h": null,
       "ret_24h": null,
       "hit_1h": null,
@@ -99,13 +71,27 @@
       "hit_24h": null
     },
     {
-      "ts": "2026-12-24T06:00:00+00:00",
+      "ts": "2026-12-24T10:00:00+00:00",
+      "coin": "BTC",
+      "horizon": "中线",
+      "score": 3.9,
+      "verdict": "偏多",
+      "price": 48226.8,
+      "ret_1h": null,
+      "ret_4h": null,
+      "ret_24h": null,
+      "hit_1h": null,
+      "hit_4h": null,
+      "hit_24h": null
+    },
+    {
+      "ts": "2026-12-24T10:00:00+00:00",
       "coin": "BTC",
       "horizon": "长线",
       "score": -2.8,
       "verdict": "观望",
-      "price": 47716.2,
-      "ret_1h": -0.238,
+      "price": 48226.8,
+      "ret_1h": null,
       "ret_4h": null,
       "ret_24h": null,
       "hit_1h": null,
@@ -113,139 +99,13 @@
       "hit_24h": null
     },
     {
-      "ts": "2026-12-24T06:00:00+00:00",
-      "coin": "BTC",
-      "horizon": "中线",
-      "score": 0.9,
-      "verdict": "观望",
-      "price": 47716.2,
-      "ret_1h": -0.238,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": null,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T06:00:00+00:00",
-      "coin": "BTC",
-      "horizon": "日线",
-      "score": -1.0,
-      "verdict": "观望",
-      "price": 47716.2,
-      "ret_1h": -0.238,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": null,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T06:00:00+00:00",
-      "coin": "BTC",
-      "horizon": "超短线",
-      "score": 4.5,
-      "verdict": "偏多",
-      "price": 47716.2,
-      "ret_1h": -0.238,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": false,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T06:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "中线",
-      "score": -0.1,
-      "verdict": "观望",
-      "price": 1544.01,
-      "ret_1h": -0.242,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": null,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T06:00:00+00:00",
-      "coin": "BTC",
-      "horizon": "15分钟",
-      "score": 6.0,
-      "verdict": "强烈做多",
-      "price": 47716.2,
-      "ret_1h": -0.238,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": false,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T06:00:00+00:00",
-      "coin": "BTC",
-      "horizon": "1小时",
-      "score": 8.0,
-      "verdict": "强烈做多",
-      "price": 47716.2,
-      "ret_1h": -0.238,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": false,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T05:00:00+00:00",
-      "coin": "BTC",
-      "horizon": "1小时",
-      "score": 7.0,
-      "verdict": "强烈做多",
-      "price": 47173.1,
-      "ret_1h": 1.151,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": true,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T05:00:00+00:00",
+      "ts": "2026-12-24T10:00:00+00:00",
       "coin": "ETH",
       "horizon": "15分钟",
-      "score": 4.0,
+      "score": 5.0,
       "verdict": "做多",
-      "price": 1531.0,
-      "ret_1h": 0.849,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": true,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T05:00:00+00:00",
-      "coin": "BTC",
-      "horizon": "15分钟",
-      "score": 7.0,
-      "verdict": "强烈做多",
-      "price": 47173.1,
-      "ret_1h": 1.151,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": true,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T05:00:00+00:00",
-      "coin": "BTC",
-      "horizon": "4小时",
-      "score": 1.0,
-      "verdict": "观望",
-      "price": 47173.1,
-      "ret_1h": 1.151,
+      "price": 1572.78,
+      "ret_1h": null,
       "ret_4h": null,
       "ret_24h": null,
       "hit_1h": null,
@@ -253,153 +113,13 @@
       "hit_24h": null
     },
     {
-      "ts": "2026-12-24T05:00:00+00:00",
-      "coin": "BTC",
-      "horizon": "日线",
-      "score": -1.0,
-      "verdict": "观望",
-      "price": 47173.1,
-      "ret_1h": 1.151,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": null,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T05:00:00+00:00",
-      "coin": "BTC",
-      "horizon": "超短线",
-      "score": 3.3,
-      "verdict": "偏多",
-      "price": 47173.1,
-      "ret_1h": 1.151,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": true,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T05:00:00+00:00",
-      "coin": "BTC",
-      "horizon": "中线",
-      "score": 0.8,
-      "verdict": "观望",
-      "price": 47173.1,
-      "ret_1h": 1.151,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": null,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T05:00:00+00:00",
-      "coin": "BTC",
-      "horizon": "长线",
-      "score": -2.8,
-      "verdict": "观望",
-      "price": 47173.1,
-      "ret_1h": 1.151,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": null,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T05:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "长线",
-      "score": -1.0,
-      "verdict": "观望",
-      "price": 1531.0,
-      "ret_1h": 0.849,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": null,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T05:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "中线",
-      "score": -0.4,
-      "verdict": "观望",
-      "price": 1531.0,
-      "ret_1h": 0.849,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": null,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T05:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "超短线",
-      "score": 2.1,
-      "verdict": "观望",
-      "price": 1531.0,
-      "ret_1h": 0.849,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": null,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T05:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "日线",
-      "score": 2.0,
-      "verdict": "观望",
-      "price": 1531.0,
-      "ret_1h": 0.849,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": null,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T05:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "4小时",
-      "score": 4.0,
-      "verdict": "做多",
-      "price": 1531.0,
-      "ret_1h": 0.849,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": true,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T05:00:00+00:00",
+      "ts": "2026-12-24T10:00:00+00:00",
       "coin": "ETH",
       "horizon": "1小时",
       "score": 5.0,
       "verdict": "做多",
-      "price": 1531.0,
-      "ret_1h": 0.849,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": true,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T04:00:00+00:00",
-      "coin": "BTC",
-      "horizon": "长线",
-      "score": -2.8,
-      "verdict": "观望",
-      "price": 47146.8,
-      "ret_1h": 0.056,
+      "price": 1572.78,
+      "ret_1h": null,
       "ret_4h": null,
       "ret_24h": null,
       "hit_1h": null,
@@ -407,111 +127,13 @@
       "hit_24h": null
     },
     {
-      "ts": "2026-12-24T04:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "日线",
-      "score": 2.0,
-      "verdict": "观望",
-      "price": 1529.08,
-      "ret_1h": 0.126,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": null,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T04:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "超短线",
-      "score": 3.4,
-      "verdict": "偏多",
-      "price": 1529.08,
-      "ret_1h": 0.126,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": true,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T04:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "中线",
-      "score": -0.2,
-      "verdict": "观望",
-      "price": 1529.08,
-      "ret_1h": 0.126,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": null,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T04:00:00+00:00",
-      "coin": "BTC",
-      "horizon": "4小时",
-      "score": 1.0,
-      "verdict": "观望",
-      "price": 47146.8,
-      "ret_1h": 0.056,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": null,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T04:00:00+00:00",
-      "coin": "BTC",
-      "horizon": "中线",
-      "score": 0.6,
-      "verdict": "观望",
-      "price": 47146.8,
-      "ret_1h": 0.056,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": null,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T04:00:00+00:00",
+      "ts": "2026-12-24T10:00:00+00:00",
       "coin": "ETH",
       "horizon": "4小时",
-      "score": 4.0,
+      "score": 5.0,
       "verdict": "做多",
-      "price": 1529.08,
-      "ret_1h": 0.126,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": true,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T04:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "1小时",
-      "score": 7.0,
-      "verdict": "强烈做多",
-      "price": 1529.08,
-      "ret_1h": 0.126,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": true,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T04:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "15分钟",
-      "score": 2.0,
-      "verdict": "观望",
-      "price": 1529.08,
-      "ret_1h": 0.126,
+      "price": 1572.78,
+      "ret_1h": null,
       "ret_4h": null,
       "ret_24h": null,
       "hit_1h": null,
@@ -519,13 +141,13 @@
       "hit_24h": null
     },
     {
-      "ts": "2026-12-24T04:00:00+00:00",
-      "coin": "BTC",
+      "ts": "2026-12-24T10:00:00+00:00",
+      "coin": "ETH",
       "horizon": "日线",
-      "score": -1.0,
+      "score": 0.0,
       "verdict": "观望",
-      "price": 47146.8,
-      "ret_1h": 0.056,
+      "price": 1572.78,
+      "ret_1h": null,
       "ret_4h": null,
       "ret_24h": null,
       "hit_1h": null,
@@ -533,171 +155,45 @@
       "hit_24h": null
     },
     {
-      "ts": "2026-12-24T04:00:00+00:00",
-      "coin": "BTC",
+      "ts": "2026-12-24T10:00:00+00:00",
+      "coin": "ETH",
       "horizon": "超短线",
+      "score": 2.5,
+      "verdict": "偏多",
+      "price": 1572.78,
+      "ret_1h": null,
+      "ret_4h": null,
+      "ret_24h": null,
+      "hit_1h": null,
+      "hit_4h": null,
+      "hit_24h": null
+    },
+    {
+      "ts": "2026-12-24T10:00:00+00:00",
+      "coin": "ETH",
+      "horizon": "中线",
       "score": 4.2,
       "verdict": "偏多",
-      "price": 47146.8,
-      "ret_1h": 0.056,
+      "price": 1572.78,
+      "ret_1h": null,
       "ret_4h": null,
       "ret_24h": null,
-      "hit_1h": true,
+      "hit_1h": null,
       "hit_4h": null,
       "hit_24h": null
     },
     {
-      "ts": "2026-12-24T04:00:00+00:00",
-      "coin": "BTC",
-      "horizon": "1小时",
-      "score": 5.0,
-      "verdict": "做多",
-      "price": 47146.8,
-      "ret_1h": 0.056,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": true,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T04:00:00+00:00",
-      "coin": "BTC",
-      "horizon": "15分钟",
-      "score": 4.0,
-      "verdict": "做多",
-      "price": 47146.8,
-      "ret_1h": 0.056,
-      "ret_4h": null,
-      "ret_24h": null,
-      "hit_1h": true,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T04:00:00+00:00",
+      "ts": "2026-12-24T10:00:00+00:00",
       "coin": "ETH",
       "horizon": "长线",
-      "score": -1.0,
+      "score": -3.9,
       "verdict": "观望",
-      "price": 1529.08,
-      "ret_1h": 0.126,
+      "price": 1572.78,
+      "ret_1h": null,
       "ret_4h": null,
       "ret_24h": null,
       "hit_1h": null,
       "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T03:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "4小时",
-      "score": 4.0,
-      "verdict": "做多",
-      "price": 1534.36,
-      "ret_1h": -0.343,
-      "ret_4h": 0.385,
-      "ret_24h": null,
-      "hit_1h": false,
-      "hit_4h": true,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T03:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "中线",
-      "score": 4.4,
-      "verdict": "偏多",
-      "price": 1534.36,
-      "ret_1h": -0.343,
-      "ret_4h": 0.385,
-      "ret_24h": null,
-      "hit_1h": false,
-      "hit_4h": true,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T03:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "日线",
-      "score": 2.0,
-      "verdict": "观望",
-      "price": 1534.36,
-      "ret_1h": -0.343,
-      "ret_4h": 0.385,
-      "ret_24h": null,
-      "hit_1h": null,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T03:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "超短线",
-      "score": 3.3,
-      "verdict": "偏多",
-      "price": 1534.36,
-      "ret_1h": -0.343,
-      "ret_4h": 0.385,
-      "ret_24h": null,
-      "hit_1h": false,
-      "hit_4h": true,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T03:00:00+00:00",
-      "coin": "BTC",
-      "horizon": "中线",
-      "score": 1.0,
-      "verdict": "观望",
-      "price": 47156.5,
-      "ret_1h": -0.021,
-      "ret_4h": 0.946,
-      "ret_24h": null,
-      "hit_1h": null,
-      "hit_4h": null,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T03:00:00+00:00",
-      "coin": "ETH",
-      "horizon": "1小时",
-      "score": 9.0,
-      "verdict": "强烈做多",
-      "price": 1534.36,
-      "ret_1h": -0.343,
-      "ret_4h": 0.385,
-      "ret_24h": null,
-      "hit_1h": false,
-      "hit_4h": true,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T03:00:00+00:00",
-      "coin": "BTC",
-      "horizon": "超短线",
-      "score": 2.9,
-      "verdict": "偏多",
-      "price": 47156.5,
-      "ret_1h": -0.021,
-      "ret_4h": 0.946,
-      "ret_24h": null,
-      "hit_1h": false,
-      "hit_4h": true,
-      "hit_24h": null
-    },
-    {
-      "ts": "2026-12-24T03:00:00+00:00",
-      "coin": "BTC",
-      "horizon": "15分钟",
-      "score": 6.0,
-      "verdict": "强烈做多",
-      "price": 47156.5,
-      "ret_1h": -0.021,
-      "ret_4h": 0.946,
-      "ret_24h": null,
-      "hit_1h": false,
-      "hit_4h": true,
       "hit_24h": null
     }
   ],
@@ -705,100 +201,100 @@
     "by_horizon": {
       "15分钟": {
         "1h": {
-          "hit": 0.4813,
-          "n": 1922
+          "hit": null,
+          "n": 0
         },
         "4h": {
-          "hit": 0.4862,
-          "n": 1917
+          "hit": null,
+          "n": 0
         },
         "24h": {
-          "hit": 0.4939,
-          "n": 1897
+          "hit": null,
+          "n": 0
         }
       },
       "1小时": {
         "1h": {
-          "hit": 0.5008,
-          "n": 1971
+          "hit": null,
+          "n": 0
         },
         "4h": {
-          "hit": 0.4921,
-          "n": 1965
+          "hit": null,
+          "n": 0
         },
         "24h": {
-          "hit": 0.5129,
-          "n": 1932
+          "hit": null,
+          "n": 0
         }
       },
       "4小时": {
         "1h": {
-          "hit": 0.5026,
-          "n": 2087
+          "hit": null,
+          "n": 0
         },
         "4h": {
-          "hit": 0.5173,
-          "n": 2084
+          "hit": null,
+          "n": 0
         },
         "24h": {
-          "hit": 0.5161,
-          "n": 2056
+          "hit": null,
+          "n": 0
         }
       },
       "中线": {
         "1h": {
-          "hit": 0.4329,
-          "n": 462
+          "hit": null,
+          "n": 0
         },
         "4h": {
-          "hit": 0.4264,
-          "n": 462
+          "hit": null,
+          "n": 0
         },
         "24h": {
-          "hit": 0.3747,
-          "n": 443
+          "hit": null,
+          "n": 0
         }
       },
       "日线": {
         "1h": {
-          "hit": 0.5156,
-          "n": 2244
+          "hit": null,
+          "n": 0
         },
         "4h": {
-          "hit": 0.5138,
-          "n": 2244
+          "hit": null,
+          "n": 0
         },
         "24h": {
-          "hit": 0.5584,
-          "n": 2244
+          "hit": null,
+          "n": 0
         }
       },
       "超短线": {
         "1h": {
-          "hit": 0.4905,
-          "n": 1531
+          "hit": null,
+          "n": 0
         },
         "4h": {
-          "hit": 0.4869,
-          "n": 1526
+          "hit": null,
+          "n": 0
         },
         "24h": {
-          "hit": 0.5113,
-          "n": 1510
+          "hit": null,
+          "n": 0
         }
       },
       "长线": {
         "1h": {
-          "hit": 0.5,
-          "n": 378
+          "hit": null,
+          "n": 0
         },
         "4h": {
-          "hit": 0.4974,
-          "n": 378
+          "hit": null,
+          "n": 0
         },
         "24h": {
-          "hit": 0.4868,
-          "n": 378
+          "hit": null,
+          "n": 0
         }
       }
     },
@@ -806,204 +302,204 @@
       "BTC": {
         "15分钟": {
           "1h": {
-            "hit": 0.5036,
-            "n": 965
+            "hit": null,
+            "n": 0
           },
           "4h": {
-            "hit": 0.4979,
-            "n": 962
+            "hit": null,
+            "n": 0
           },
           "24h": {
-            "hit": 0.4864,
-            "n": 954
+            "hit": null,
+            "n": 0
           }
         },
         "1小时": {
           "1h": {
-            "hit": 0.5224,
-            "n": 1003
+            "hit": null,
+            "n": 0
           },
           "4h": {
-            "hit": 0.515,
-            "n": 1000
+            "hit": null,
+            "n": 0
           },
           "24h": {
-            "hit": 0.5163,
-            "n": 984
+            "hit": null,
+            "n": 0
           }
         },
         "4小时": {
           "1h": {
-            "hit": 0.5198,
-            "n": 1058
+            "hit": null,
+            "n": 0
           },
           "4h": {
-            "hit": 0.5331,
-            "n": 1058
+            "hit": null,
+            "n": 0
           },
           "24h": {
-            "hit": 0.5257,
-            "n": 1050
+            "hit": null,
+            "n": 0
           }
         },
         "中线": {
           "1h": {
-            "hit": 0.4204,
-            "n": 157
+            "hit": null,
+            "n": 0
           },
           "4h": {
-            "hit": 0.4459,
-            "n": 157
+            "hit": null,
+            "n": 0
           },
           "24h": {
-            "hit": 0.4351,
-            "n": 154
+            "hit": null,
+            "n": 0
           }
         },
         "日线": {
           "1h": {
-            "hit": 0.5205,
-            "n": 1026
+            "hit": null,
+            "n": 0
           },
           "4h": {
-            "hit": 0.5312,
-            "n": 1026
+            "hit": null,
+            "n": 0
           },
           "24h": {
-            "hit": 0.5819,
-            "n": 1026
+            "hit": null,
+            "n": 0
           }
         },
         "超短线": {
           "1h": {
-            "hit": 0.5013,
-            "n": 768
+            "hit": null,
+            "n": 0
           },
           "4h": {
-            "hit": 0.4954,
-            "n": 765
+            "hit": null,
+            "n": 0
           },
           "24h": {
-            "hit": 0.5033,
-            "n": 757
+            "hit": null,
+            "n": 0
           }
         },
         "长线": {
           "1h": {
-            "hit": 0.4091,
-            "n": 66
+            "hit": null,
+            "n": 0
           },
           "4h": {
-            "hit": 0.4242,
-            "n": 66
+            "hit": null,
+            "n": 0
           },
           "24h": {
-            "hit": 0.1515,
-            "n": 66
+            "hit": null,
+            "n": 0
           }
         }
       },
       "ETH": {
         "15分钟": {
           "1h": {
-            "hit": 0.4587,
-            "n": 957
+            "hit": null,
+            "n": 0
           },
           "4h": {
-            "hit": 0.4743,
-            "n": 955
+            "hit": null,
+            "n": 0
           },
           "24h": {
-            "hit": 0.5016,
-            "n": 943
+            "hit": null,
+            "n": 0
           }
         },
         "1小时": {
           "1h": {
-            "hit": 0.4783,
-            "n": 968
+            "hit": null,
+            "n": 0
           },
           "4h": {
-            "hit": 0.4684,
-            "n": 965
+            "hit": null,
+            "n": 0
           },
           "24h": {
-            "hit": 0.5095,
-            "n": 948
+            "hit": null,
+            "n": 0
           }
         },
         "4小时": {
           "1h": {
-            "hit": 0.4849,
-            "n": 1029
+            "hit": null,
+            "n": 0
           },
           "4h": {
-            "hit": 0.501,
-            "n": 1026
+            "hit": null,
+            "n": 0
           },
           "24h": {
-            "hit": 0.506,
-            "n": 1006
+            "hit": null,
+            "n": 0
           }
         },
         "中线": {
           "1h": {
-            "hit": 0.4393,
-            "n": 305
+            "hit": null,
+            "n": 0
           },
           "4h": {
-            "hit": 0.4164,
-            "n": 305
+            "hit": null,
+            "n": 0
           },
           "24h": {
-            "hit": 0.3426,
-            "n": 289
+            "hit": null,
+            "n": 0
           }
         },
         "日线": {
           "1h": {
-            "hit": 0.5115,
-            "n": 1218
+            "hit": null,
+            "n": 0
           },
           "4h": {
-            "hit": 0.4992,
-            "n": 1218
+            "hit": null,
+            "n": 0
           },
           "24h": {
-            "hit": 0.5386,
-            "n": 1218
+            "hit": null,
+            "n": 0
           }
         },
         "超短线": {
           "1h": {
-            "hit": 0.4797,
-            "n": 763
+            "hit": null,
+            "n": 0
           },
           "4h": {
-            "hit": 0.4783,
-            "n": 761
+            "hit": null,
+            "n": 0
           },
           "24h": {
-            "hit": 0.5193,
-            "n": 753
+            "hit": null,
+            "n": 0
           }
         },
         "长线": {
           "1h": {
-            "hit": 0.5192,
-            "n": 312
+            "hit": null,
+            "n": 0
           },
           "4h": {
-            "hit": 0.5128,
-            "n": 312
+            "hit": null,
+            "n": 0
           },
           "24h": {
-            "hit": 0.5577,
-            "n": 312
+            "hit": null,
+            "n": 0
           }
         }
       }
     }
   },
-  "count": 20174
+  "count": 14
 }
