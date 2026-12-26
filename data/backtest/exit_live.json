@@ -1,44 +1,54 @@
 {
-  "generated": "2026-12-26T07:31:44.137726+00:00",
+  "generated": "2026-12-26T09:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 48949.9,
-      "funding": 4.16300871689e-05,
+      "price": 49113.9,
+      "funding": -1.09794884023e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 49418.09,
-          "account_stop_25x": 48656.2,
-          "price": 48949.9
+          "trail_stop": 49503.04,
+          "account_stop_25x": 48819.22,
+          "price": 49113.9
         },
         "short": {
-          "action": "平仓",
-          "reason": "现价已经升破吊灯止损",
-          "trail_stop": 48864.81,
-          "account_stop_25x": 49243.6,
-          "price": 48949.9
+          "action": "减仓",
+          "reason": "MACD 绿柱在缩短",
+          "trail_stop": 49205.56,
+          "account_stop_25x": 49408.58,
+          "price": 49113.9
         }
+      },
+      "score_hint": {
+        "score": -1.0,
+        "verdict": "观望",
+        "price": 49113.9
       }
     },
     "ETH": {
-      "price": 1558.31,
-      "funding": -6.0634262157e-06,
+      "price": 1567.43,
+      "funding": 1.0025817224e-06,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1582.65,
-          "account_stop_25x": 1548.96,
-          "price": 1558.31
+          "trail_stop": 1585.05,
+          "account_stop_25x": 1558.03,
+          "price": 1567.43
         },
         "short": {
-          "action": "持有",
-          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 1567.34,
-          "account_stop_25x": 1567.66,
-          "price": 1558.31
+          "action": "平仓",
+          "reason": "现价已经升破吊灯止损；MACD 绿柱在缩短；KDJ 的 K 上穿 D",
+          "trail_stop": 1564.94,
+          "account_stop_25x": 1576.83,
+          "price": 1567.43
         }
+      },
+      "score_hint": {
+        "score": 2.0,
+        "verdict": "观望",
+        "price": 1567.43
       }
     }
   }
