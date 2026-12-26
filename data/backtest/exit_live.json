@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-26T09:00:00+00:00",
+  "generated": "2026-12-26T16:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 49113.9,
-      "funding": -1.09794884023e-05,
+      "price": 49355.9,
+      "funding": 1.28343683018e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 49503.04,
-          "account_stop_25x": 48819.22,
-          "price": 49113.9
+          "trail_stop": 49577.66,
+          "account_stop_25x": 49059.76,
+          "price": 49355.9
         },
         "short": {
-          "action": "减仓",
-          "reason": "MACD 绿柱在缩短",
-          "trail_stop": 49205.56,
-          "account_stop_25x": 49408.58,
-          "price": 49113.9
+          "action": "平仓",
+          "reason": "现价已经升破吊灯止损",
+          "trail_stop": 49279.34,
+          "account_stop_25x": 49652.04,
+          "price": 49355.9
         }
       },
       "score_hint": {
-        "score": -1.0,
-        "verdict": "观望",
-        "price": 49113.9
+        "score": 6.0,
+        "verdict": "强烈做多",
+        "price": 49355.9
       }
     },
     "ETH": {
-      "price": 1567.43,
-      "funding": 1.0025817224e-06,
+      "price": 1574.71,
+      "funding": -8.1984293922e-06,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1585.05,
-          "account_stop_25x": 1558.03,
-          "price": 1567.43
+          "trail_stop": 1588.18,
+          "account_stop_25x": 1565.26,
+          "price": 1574.71
         },
         "short": {
           "action": "平仓",
-          "reason": "现价已经升破吊灯止损；MACD 绿柱在缩短；KDJ 的 K 上穿 D",
-          "trail_stop": 1564.94,
-          "account_stop_25x": 1576.83,
-          "price": 1567.43
+          "reason": "现价已经升破吊灯止损",
+          "trail_stop": 1561.81,
+          "account_stop_25x": 1584.16,
+          "price": 1574.71
         }
       },
       "score_hint": {
-        "score": 2.0,
-        "verdict": "观望",
-        "price": 1567.43
+        "score": 8.0,
+        "verdict": "强烈做多",
+        "price": 1574.71
       }
     }
   }
