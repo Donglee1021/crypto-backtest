@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-27T00:00:00+00:00",
+  "generated": "2026-12-27T07:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 49325.4,
+      "price": 49307.5,
       "funding": 2.15644116016e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 49708.93,
-          "account_stop_25x": 49029.45,
-          "price": 49325.4
+          "trail_stop": 49854.2,
+          "account_stop_25x": 49011.65,
+          "price": 49307.5
         },
         "short": {
-          "action": "持有",
-          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 49587.87,
-          "account_stop_25x": 49621.35,
-          "price": 49325.4
+          "action": "减仓",
+          "reason": "MACD 绿柱在缩短",
+          "trail_stop": 49442.6,
+          "account_stop_25x": 49603.35,
+          "price": 49307.5
         }
       },
       "score_hint": {
-        "score": 0.0,
-        "verdict": "观望",
-        "price": 49325.4
+        "score": 4.0,
+        "verdict": "做多",
+        "price": 49307.5
       }
     },
     "ETH": {
-      "price": 1578.49,
+      "price": 1581.62,
       "funding": -8.98582056e-07,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1592.51,
-          "account_stop_25x": 1569.02,
-          "price": 1578.49
+          "trail_stop": 1597.62,
+          "account_stop_25x": 1572.13,
+          "price": 1581.62
         },
         "short": {
-          "action": "持有",
-          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 1582.66,
-          "account_stop_25x": 1587.96,
-          "price": 1578.49
+          "action": "平仓",
+          "reason": "现价已经升破吊灯止损",
+          "trail_stop": 1577.55,
+          "account_stop_25x": 1591.11,
+          "price": 1581.62
         }
       },
       "score_hint": {
-        "score": 6.0,
+        "score": 9.0,
         "verdict": "强烈做多",
-        "price": 1578.49
+        "price": 1581.62
       }
     }
   }
