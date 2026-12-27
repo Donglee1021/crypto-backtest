@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-27T19:00:00+00:00",
+  "generated": "2026-12-27T23:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 50177.5,
+      "price": 49554.6,
       "funding": -2.98809496217e-05,
       "live": {
         "long": {
           "action": "持有",
           "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 49385.87,
-          "account_stop_25x": 49876.43,
-          "price": 50177.5
+          "trail_stop": 49293.67,
+          "account_stop_25x": 49257.27,
+          "price": 49554.6
         },
         "short": {
-          "action": "平仓",
-          "reason": "现价已经升破吊灯止损",
-          "trail_stop": 49664.93,
-          "account_stop_25x": 50478.57,
-          "price": 50177.5
+          "action": "持有",
+          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
+          "trail_stop": 49757.13,
+          "account_stop_25x": 49851.93,
+          "price": 49554.6
         }
       },
       "score_hint": {
-        "score": 9.0,
-        "verdict": "强烈做多",
-        "price": 50177.5
+        "score": -2.0,
+        "verdict": "观望",
+        "price": 49554.6
       }
     },
     "ETH": {
-      "price": 1607.12,
+      "price": 1586.36,
       "funding": 1.9782217177e-06,
       "live": {
         "long": {
           "action": "持有",
           "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 1581.18,
-          "account_stop_25x": 1597.48,
-          "price": 1607.12
+          "trail_stop": 1578.7,
+          "account_stop_25x": 1576.84,
+          "price": 1586.36
         },
         "short": {
-          "action": "平仓",
-          "reason": "现价已经升破吊灯止损",
-          "trail_stop": 1587.23,
-          "account_stop_25x": 1616.76,
-          "price": 1607.12
+          "action": "持有",
+          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
+          "trail_stop": 1589.71,
+          "account_stop_25x": 1595.88,
+          "price": 1586.36
         }
       },
       "score_hint": {
-        "score": 9.0,
-        "verdict": "强烈做多",
-        "price": 1607.12
+        "score": -2.0,
+        "verdict": "观望",
+        "price": 1586.36
       }
     }
   }
