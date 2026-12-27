@@ -1,10 +1,9 @@
 {
-  "generated": "2026-12-27T07:00:00+00:00",
+  "generated": "2026-12-27T07:59:13.342112+00:00",
   "coins": {
     "BTC": {
       "price": 49307.5,
-      "funding": 2.15644116016e-05,
-      "fng": 16,
+      "funding_points": 90,
       "horizons": {
         "15分钟": {
           "score": 6.0,
@@ -27,7 +26,7 @@
           "price": 49307.5
         },
         "超短线": {
-          "score": 2.9,
+          "score": 5.0,
           "verdict": "偏多",
           "price": 49307.5
         },
@@ -41,50 +40,50 @@
           "verdict": "观望",
           "price": 49307.5
         }
-      }
+      },
+      "fng": 16
     },
     "ETH": {
-      "price": 1581.62,
-      "funding": -8.98582056e-07,
-      "fng": 16,
+      "price": 1583.48,
+      "funding_points": 91,
       "horizons": {
         "15分钟": {
-          "score": 7.0,
-          "verdict": "强烈做多",
-          "price": 1581.62
+          "score": 4.0,
+          "verdict": "做多",
+          "price": 1583.48
         },
         "1小时": {
-          "score": 9.0,
+          "score": 7.0,
           "verdict": "强烈做多",
-          "price": 1581.62
+          "price": 1583.48
         },
         "4小时": {
-          "score": 1.0,
-          "verdict": "观望",
-          "price": 1581.62
+          "score": 3.0,
+          "verdict": "做多",
+          "price": 1583.48
         },
         "日线": {
           "score": 0.0,
           "verdict": "观望",
-          "price": 1581.62
+          "price": 1583.48
         },
         "超短线": {
-          "score": 2.5,
+          "score": 4.6,
           "verdict": "偏多",
-          "price": 1581.62
+          "price": 1583.48
         },
         "中线": {
-          "score": 0.4,
+          "score": 0.5,
           "verdict": "观望",
-          "price": 1581.62
+          "price": 1583.48
         },
         "长线": {
           "score": -2.3,
           "verdict": "观望",
-          "price": 1581.62
+          "price": 1583.48
         }
-      }
+      },
+      "fng": 16
     }
-  },
-  "backtest_generated": null
+  }
 }
