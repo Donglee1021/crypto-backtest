@@ -1,44 +1,54 @@
 {
-  "generated": "2026-12-28T08:24:57.001974+00:00",
+  "generated": "2026-12-28T16:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 47980.8,
-      "funding": 3.55983202e-05,
+      "price": 48531.6,
+      "funding": 2.90646381817e-05,
       "live": {
         "long": {
           "action": "平仓",
-          "reason": "现价已经跌破吊灯止损；放量且这根 K 线对着持仓",
-          "trail_stop": 49232.67,
-          "account_stop_25x": 47692.92,
-          "price": 47980.8
+          "reason": "现价已经跌破吊灯止损",
+          "trail_stop": 49195.25,
+          "account_stop_25x": 48240.41,
+          "price": 48531.6
         },
         "short": {
           "action": "持有",
           "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 48857.33,
-          "account_stop_25x": 48268.68,
-          "price": 47980.8
+          "trail_stop": 48894.75,
+          "account_stop_25x": 48822.79,
+          "price": 48531.6
         }
+      },
+      "score_hint": {
+        "score": 1.0,
+        "verdict": "观望",
+        "price": 48531.6
       }
     },
     "ETH": {
-      "price": 1530.05,
-      "funding": 5.06834399073e-05,
+      "price": 1540.59,
+      "funding": 2.29661141331e-05,
       "live": {
         "long": {
           "action": "平仓",
-          "reason": "现价已经跌破吊灯止损；放量且这根 K 线对着持仓",
-          "trail_stop": 1575.76,
-          "account_stop_25x": 1520.87,
-          "price": 1530.05
+          "reason": "现价已经跌破吊灯止损",
+          "trail_stop": 1576.79,
+          "account_stop_25x": 1531.35,
+          "price": 1540.59
         },
         "short": {
-          "action": "持有",
-          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 1563.17,
-          "account_stop_25x": 1539.23,
-          "price": 1530.05
+          "action": "减仓",
+          "reason": "MACD 绿柱在缩短",
+          "trail_stop": 1562.14,
+          "account_stop_25x": 1549.83,
+          "price": 1540.59
         }
+      },
+      "score_hint": {
+        "score": -3.0,
+        "verdict": "做空",
+        "price": 1540.59
       }
     }
   }
