@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-28T16:00:00+00:00",
+  "generated": "2026-12-29T01:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 48531.6,
-      "funding": 2.90646381817e-05,
+      "price": 48916.0,
+      "funding": 4.39891515076e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 49195.25,
-          "account_stop_25x": 48240.41,
-          "price": 48531.6
+          "trail_stop": 49323.97,
+          "account_stop_25x": 48622.5,
+          "price": 48916.0
         },
         "short": {
-          "action": "持有",
-          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
-          "trail_stop": 48894.75,
-          "account_stop_25x": 48822.79,
-          "price": 48531.6
+          "action": "平仓",
+          "reason": "现价已经升破吊灯止损",
+          "trail_stop": 48766.03,
+          "account_stop_25x": 49209.5,
+          "price": 48916.0
         }
       },
       "score_hint": {
-        "score": 1.0,
-        "verdict": "观望",
-        "price": 48531.6
+        "score": 7.0,
+        "verdict": "强烈做多",
+        "price": 48916.0
       }
     },
     "ETH": {
-      "price": 1540.59,
-      "funding": 2.29661141331e-05,
+      "price": 1568.43,
+      "funding": -1.3175425226e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1576.79,
-          "account_stop_25x": 1531.35,
-          "price": 1540.59
+          "trail_stop": 1578.19,
+          "account_stop_25x": 1559.02,
+          "price": 1568.43
         },
         "short": {
-          "action": "减仓",
-          "reason": "MACD 绿柱在缩短",
-          "trail_stop": 1562.14,
-          "account_stop_25x": 1549.83,
-          "price": 1540.59
+          "action": "平仓",
+          "reason": "现价已经升破吊灯止损",
+          "trail_stop": 1560.74,
+          "account_stop_25x": 1577.84,
+          "price": 1568.43
         }
       },
       "score_hint": {
-        "score": -3.0,
-        "verdict": "做空",
-        "price": 1540.59
+        "score": 7.0,
+        "verdict": "强烈做多",
+        "price": 1568.43
       }
     }
   }
