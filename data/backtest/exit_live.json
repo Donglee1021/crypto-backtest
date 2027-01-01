@@ -1,44 +1,54 @@
 {
-  "generated": "2027-01-01T08:36:56.311327+00:00",
+  "generated": "2027-01-01T15:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 49384.4,
+      "price": 48934.8,
       "funding": 3.44860279982e-05,
       "live": {
         "long": {
           "action": "平仓",
-          "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 50702.97,
-          "account_stop_25x": 49088.09,
-          "price": 49384.4
+          "reason": "现价已经跌破吊灯止损；KDJ 的 K 下穿 D；放量且这根 K 线对着持仓",
+          "trail_stop": 50700.07,
+          "account_stop_25x": 48641.19,
+          "price": 48934.8
         },
         "short": {
-          "action": "平仓",
-          "reason": "现价已经升破吊灯止损；MACD 绿柱在缩短",
-          "trail_stop": 49189.53,
-          "account_stop_25x": 49680.71,
-          "price": 49384.4
+          "action": "持有",
+          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
+          "trail_stop": 49192.43,
+          "account_stop_25x": 49228.41,
+          "price": 48934.8
         }
+      },
+      "score_hint": {
+        "score": -2.0,
+        "verdict": "观望",
+        "price": 48934.8
       }
     },
     "ETH": {
-      "price": 1599.57,
+      "price": 1606.62,
       "funding": -1.7389086185e-06,
       "live": {
         "long": {
           "action": "平仓",
-          "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1623.23,
-          "account_stop_25x": 1589.97,
-          "price": 1599.57
+          "reason": "现价已经跌破吊灯止损；KDJ 的 K 下穿 D；放量且这根 K 线对着持仓",
+          "trail_stop": 1622.69,
+          "account_stop_25x": 1596.98,
+          "price": 1606.62
         },
         "short": {
           "action": "平仓",
-          "reason": "现价已经升破吊灯止损；MACD 绿柱在缩短",
-          "trail_stop": 1585.35,
-          "account_stop_25x": 1609.17,
-          "price": 1599.57
+          "reason": "现价已经升破吊灯止损",
+          "trail_stop": 1585.89,
+          "account_stop_25x": 1616.26,
+          "price": 1606.62
         }
+      },
+      "score_hint": {
+        "score": 3.0,
+        "verdict": "做多",
+        "price": 1606.62
       }
     }
   }
