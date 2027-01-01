@@ -1,54 +1,44 @@
 {
-  "generated": "2027-01-01T06:00:00+00:00",
+  "generated": "2027-01-01T08:36:56.311327+00:00",
   "coins": {
     "BTC": {
-      "price": 49143.8,
-      "funding": 4.17983970998e-05,
+      "price": 49384.4,
+      "funding": 3.44860279982e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 50646.03,
-          "account_stop_25x": 48848.94,
-          "price": 49143.8
-        },
-        "short": {
-          "action": "减仓",
-          "reason": "MACD 绿柱在缩短",
-          "trail_stop": 49246.47,
-          "account_stop_25x": 49438.66,
-          "price": 49143.8
-        }
-      },
-      "score_hint": {
-        "score": -1.0,
-        "verdict": "观望",
-        "price": 49143.8
-      }
-    },
-    "ETH": {
-      "price": 1592.11,
-      "funding": 3.61806162435e-05,
-      "live": {
-        "long": {
-          "action": "平仓",
-          "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1621.92,
-          "account_stop_25x": 1582.56,
-          "price": 1592.11
+          "trail_stop": 50702.97,
+          "account_stop_25x": 49088.09,
+          "price": 49384.4
         },
         "short": {
           "action": "平仓",
           "reason": "现价已经升破吊灯止损；MACD 绿柱在缩短",
-          "trail_stop": 1586.66,
-          "account_stop_25x": 1601.66,
-          "price": 1592.11
+          "trail_stop": 49189.53,
+          "account_stop_25x": 49680.71,
+          "price": 49384.4
         }
-      },
-      "score_hint": {
-        "score": 0.0,
-        "verdict": "观望",
-        "price": 1592.11
+      }
+    },
+    "ETH": {
+      "price": 1599.57,
+      "funding": -1.7389086185e-06,
+      "live": {
+        "long": {
+          "action": "平仓",
+          "reason": "现价已经跌破吊灯止损",
+          "trail_stop": 1623.23,
+          "account_stop_25x": 1589.97,
+          "price": 1599.57
+        },
+        "short": {
+          "action": "平仓",
+          "reason": "现价已经升破吊灯止损；MACD 绿柱在缩短",
+          "trail_stop": 1585.35,
+          "account_stop_25x": 1609.17,
+          "price": 1599.57
+        }
       }
     }
   }
