@@ -1,44 +1,54 @@
 {
-  "generated": "2027-01-02T08:00:32.905360+00:00",
+  "generated": "2027-01-02T11:00:00+00:00",
   "coins": {
     "BTC": {
-      "price": 46797.6,
+      "price": 47152.3,
       "funding": 5.39315280026e-05,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 50011.12,
-          "account_stop_25x": 46516.81,
-          "price": 46797.6
+          "trail_stop": 50016.01,
+          "account_stop_25x": 46869.39,
+          "price": 47152.3
         },
         "short": {
-          "action": "减仓",
-          "reason": "MACD 绿柱在缩短",
-          "trail_stop": 47639.38,
-          "account_stop_25x": 47078.39,
-          "price": 46797.6
+          "action": "持有",
+          "reason": "吊灯还在，动量、费率和量能都没有对着这笔仓位",
+          "trail_stop": 47569.39,
+          "account_stop_25x": 47435.21,
+          "price": 47152.3
         }
+      },
+      "score_hint": {
+        "score": -3.0,
+        "verdict": "做空",
+        "price": 47152.3
       }
     },
     "ETH": {
-      "price": 1521.99,
+      "price": 1525.99,
       "funding": 3.8481479024e-06,
       "live": {
         "long": {
           "action": "平仓",
           "reason": "现价已经跌破吊灯止损",
-          "trail_stop": 1604.69,
-          "account_stop_25x": 1512.86,
-          "price": 1521.99
+          "trail_stop": 1608.21,
+          "account_stop_25x": 1516.83,
+          "price": 1525.99
         },
         "short": {
           "action": "减仓",
           "reason": "MACD 绿柱在缩短",
-          "trail_stop": 1558.11,
-          "account_stop_25x": 1531.12,
-          "price": 1521.99
+          "trail_stop": 1554.59,
+          "account_stop_25x": 1535.15,
+          "price": 1525.99
         }
+      },
+      "score_hint": {
+        "score": -3.0,
+        "verdict": "做空",
+        "price": 1525.99
       }
     }
   }
